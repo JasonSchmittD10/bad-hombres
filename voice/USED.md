@@ -234,3 +234,11 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   proofreader Cornelis Kiel at work" — bearded man squinting through spectacles at his desk (Wikimedia Commons, public
   domain). Instagram: carousel hook "The point was on his bench"; award "He still lost by a point"; Power Lines noted Wes
   ninth there and third in the standings.
+- **wk 12 Monday Night Watch** (Mike Hunt, Nov 30; 819 characters signed; chat export ends Oct 23, so no chat accent).
+  Opening: Wes "has looked like a playoff team all year" → started Bhayshul Tuten, "who was out" → David's lead "that
+  might stick". Devices: "The rest of Sunday sorted itself out." one-line roll call of the decided games (no scores);
+  pivot "So it's Panthers at Bucs."; Wes needs McMillan to outscore Bucky Irving "by about 32" (the only number), loser
+  "drops into a four-way tie for second"; David "a game off the playoff line… a season that looked finished isn't";
+  Erick "needs a miracle from Bryce Young and Chuba Hubbard to catch Tola. Same game, longer odds." Closer: "Tonight Wes
+  is the biggest Panthers fan alive, and David has never needed Bucky Irving more." Homepage live line: Jason watching
+  Panthers-Bucs "as a man with nothing left to do". No labels, no CAPS.
