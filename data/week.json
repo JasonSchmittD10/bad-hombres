@@ -1,115 +1,115 @@
 {
   "week": 12,
   "status": "live",
-  "updated": "2026-11-27T00:28:44-05:00",
+  "updated": "2026-11-29T19:21:15-05:00",
   "note": "Yahoo projections scraped from the league's team pages. Same shape as /api/scoreboard. See scripts/UPDATE_WEEK.md.",
   "matchups": [
     {
       "a": {
         "m": "Jason",
         "t": "Pull-Out Game Weak",
-        "s": 100.6,
-        "p": 132.73,
-        "lp": 165.77,
-        "togo": 5
+        "s": 161.52,
+        "p": 131.51,
+        "lp": 175.05,
+        "togo": 1
       },
       "b": {
         "m": "Drew",
         "t": "I Stand with Jordon",
-        "s": 38.72,
-        "p": 122.72,
-        "lp": 106.69,
-        "togo": 5
+        "s": 91.52,
+        "p": 124.05,
+        "lp": 105.98,
+        "togo": 2
       }
     },
     {
       "a": {
         "m": "Tola",
         "t": "Alien Awareness",
-        "s": 57.5,
-        "p": 122.99,
-        "lp": 159.96,
-        "togo": 7
+        "s": 179.02,
+        "p": 121.86,
+        "lp": 189.1,
+        "togo": 3
       },
       "b": {
         "m": "Erick",
         "t": "King In The North",
-        "s": 1.9,
-        "p": 118.56,
-        "lp": 109.07,
-        "togo": 8
+        "s": 97.4,
+        "p": 123.5,
+        "lp": 128.44,
+        "togo": 3
       }
     },
     {
       "a": {
         "m": "Hoa",
         "t": "Critical Chase Theory",
-        "s": 32.2,
-        "p": 131.54,
-        "lp": 141.89,
-        "togo": 7
+        "s": 98.04,
+        "p": 132.47,
+        "lp": 109.47,
+        "togo": 2
       },
       "b": {
         "m": "Dylan",
         "t": "Carlie’s Headset",
-        "s": 44.14,
-        "p": 122.07,
-        "lp": 109.15,
-        "togo": 5
+        "s": 78.74,
+        "p": 117.31,
+        "lp": 89.96,
+        "togo": 1
       }
     },
     {
       "a": {
         "m": "David",
         "t": "Drain the Swamp",
-        "s": 15.16,
-        "p": 132.78,
-        "lp": 123.3,
-        "togo": 7
+        "s": 103.76,
+        "p": 125.5,
+        "lp": 125.05,
+        "togo": 4
       },
       "b": {
         "m": "Wes",
         "t": "MikeLee4 Prez",
-        "s": 30.64,
-        "p": 131.71,
-        "lp": 99.12,
-        "togo": 5
+        "s": 71.64,
+        "p": 116.66,
+        "lp": 85.83,
+        "togo": 1
       }
     },
     {
       "a": {
         "m": "Chris",
         "t": "Maye the Force Be With You",
-        "s": 107.8,
-        "p": 125.56,
-        "lp": 143.24,
-        "togo": 3
+        "s": 155.4,
+        "p": 126.93,
+        "lp": 155.5,
+        "togo": 1
       },
       "b": {
         "m": "Matt",
         "t": "San Diego Chillin’",
-        "s": 17.4,
-        "p": 112.79,
-        "lp": 105.55,
-        "togo": 7
+        "s": 96.2,
+        "p": 113.1,
+        "lp": 96.69,
+        "togo": 2
       }
     },
     {
       "a": {
         "m": "Zack",
         "t": "Sewer Pigeons",
-        "s": 0.0,
-        "p": 114.22,
-        "lp": 114.22,
-        "togo": 9
+        "s": 113.44,
+        "p": 121.18,
+        "lp": 135.32,
+        "togo": 2
       },
       "b": {
         "m": "Adam",
         "t": "Suck My Diggs",
-        "s": 40.92,
-        "p": 114.71,
-        "lp": 103.12,
-        "togo": 6
+        "s": 93.02,
+        "p": 116.81,
+        "lp": 102.7,
+        "togo": 2
       }
     }
   ],
@@ -129,9 +129,9 @@
         "val": 47
       },
       {
-        "who": "Chris",
-        "sub": "Javonte Williams",
-        "val": 33.3
+        "who": "Tola",
+        "sub": "Rhamondre Stevenson",
+        "val": 42
       }
     ],
     "projected": [
@@ -143,12 +143,12 @@
       {
         "who": "Erick",
         "sub": "Jaxon Smith-Njigba",
-        "val": 25.28
+        "val": 25.48
       },
       {
         "who": "Hoa",
         "sub": "Joe Burrow",
-        "val": 23.71
+        "val": 22.79
       }
     ]
   },
@@ -156,10 +156,10 @@
   "nextKickoff": "2026-11-25T20:00:00-05:00",
   "nextKickoffLabel": "Wednesday, Nov 25 · 8:00 PM ET",
   "nextGame": {
-    "away": "DEN",
-    "home": "PIT",
-    "kickoff": "2026-11-27T15:00:00-05:00",
-    "label": "Friday, Nov 27 at 3:00 PM ET",
-    "network": "Prime Video"
+    "away": "LV",
+    "home": "CLE",
+    "kickoff": "2026-11-29T20:20:00-05:00",
+    "label": "Sunday, Nov 29 at 8:20 PM ET",
+    "network": "NBC"
   }
 }
