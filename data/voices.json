@@ -132,6 +132,12 @@
         "index": -4,
         "paRank": 8,
         "standingsRank": 12
+      },
+      {
+        "week": 12,
+        "index": -3,
+        "paRank": 8,
+        "standingsRank": 11
       }
     ]
   },
@@ -200,6 +206,12 @@
       "week": 12,
       "a": "Jason",
       "b": "Drew",
+      "reason": "The playoff line"
+    },
+    {
+      "week": 13,
+      "a": "Hoa",
+      "b": "Adam",
       "reason": "The playoff line"
     }
   ]

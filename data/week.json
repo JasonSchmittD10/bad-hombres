@@ -1,165 +1,165 @@
 {
-  "week": 12,
-  "status": "live",
-  "updated": "2026-12-01T00:23:33-05:00",
-  "note": "Yahoo projections scraped from the league's team pages. Same shape as /api/scoreboard. See scripts/UPDATE_WEEK.md.",
-  "matchups": [
-    {
-      "a": {
-        "m": "Jason",
-        "t": "Pull-Out Game Weak",
-        "s": 170.12,
-        "p": 131.56,
-        "lp": 170.12,
-        "togo": 0
-      },
-      "b": {
-        "m": "Drew",
-        "t": "I Stand with Jordon",
-        "s": 105.32,
-        "p": 123.95,
-        "lp": 105.32,
-        "togo": 0
-      }
-    },
-    {
-      "a": {
-        "m": "Tola",
-        "t": "Alien Awareness",
-        "s": 180.32,
-        "p": 121.76,
-        "lp": 180.32,
-        "togo": 0
-      },
-      "b": {
-        "m": "Erick",
-        "t": "King In The North",
-        "s": 167.56,
-        "p": 123.63,
-        "lp": 167.56,
-        "togo": 0
-      }
-    },
-    {
-      "a": {
-        "m": "Hoa",
-        "t": "Critical Chase Theory",
-        "s": 108.94,
-        "p": 132.49,
-        "lp": 108.94,
-        "togo": 0
-      },
-      "b": {
-        "m": "Dylan",
-        "t": "Carlie’s Headset",
-        "s": 90.74,
-        "p": 117.3,
-        "lp": 90.74,
-        "togo": 0
-      }
-    },
-    {
-      "a": {
-        "m": "David",
-        "t": "Drain the Swamp",
-        "s": 135.46,
-        "p": 125.71,
-        "lp": 135.46,
-        "togo": 0
-      },
-      "b": {
-        "m": "Wes",
-        "t": "MikeLee4 Prez",
-        "s": 85.34,
-        "p": 104.65,
-        "lp": 85.34,
-        "togo": 0
-      }
-    },
-    {
-      "a": {
-        "m": "Chris",
-        "t": "Maye the Force Be With You",
-        "s": 155.9,
-        "p": 126.9,
-        "lp": 155.9,
-        "togo": 0
-      },
-      "b": {
-        "m": "Matt",
-        "t": "San Diego Chillin’",
-        "s": 96.2,
-        "p": 103.52,
-        "lp": 96.2,
-        "togo": 0
-      }
-    },
-    {
-      "a": {
-        "m": "Zack",
-        "t": "Sewer Pigeons",
-        "s": 125.74,
-        "p": 122.61,
-        "lp": 125.74,
-        "togo": 0
-      },
-      "b": {
-        "m": "Adam",
-        "t": "Suck My Diggs",
-        "s": 99.12,
-        "p": 116.67,
-        "lp": 99.12,
-        "togo": 0
-      }
-    }
-  ],
-  "bonus": {
-    "week": 12,
-    "nm": "Mr. Big Dick",
-    "cr": "Highest individual player score",
-    "actual": [
-      {
-        "who": "Jason",
-        "sub": "Jahmyr Gibbs",
-        "val": 50.2
-      },
-      {
-        "who": "Erick",
-        "sub": "Chuba Hubbard",
-        "val": 48
-      },
-      {
-        "who": "Tola",
-        "sub": "DeVonta Smith",
-        "val": 47
-      }
-    ],
-    "projected": [
-      {
-        "who": "Jason",
-        "sub": "Jahmyr Gibbs",
-        "val": 27.56
-      },
-      {
-        "who": "Erick",
-        "sub": "Jaxon Smith-Njigba",
-        "val": 25.48
-      },
-      {
-        "who": "Hoa",
-        "sub": "Joe Burrow",
-        "val": 22.79
-      }
-    ]
+ "week": 12,
+ "status": "final",
+ "updated": "2026-12-01T07:13:45-05:00",
+ "note": "Yahoo projections scraped from the league's team pages. Same shape as /api/scoreboard. See scripts/UPDATE_WEEK.md.",
+ "matchups": [
+  {
+   "a": {
+    "m": "Jason",
+    "t": "Pull-Out Game Weak",
+    "s": 170.12,
+    "p": 131.56,
+    "lp": 170.12,
+    "togo": 0
+   },
+   "b": {
+    "m": "Drew",
+    "t": "I Stand with Jordon",
+    "s": 105.32,
+    "p": 123.95,
+    "lp": 105.32,
+    "togo": 0
+   }
   },
-  "nextWeek": 12,
-  "nextKickoff": "2026-11-25T20:00:00-05:00",
-  "nextKickoffLabel": "Wednesday, Nov 25 · 8:00 PM ET",
-  "nextGame": {
-    "away": "KC",
-    "home": "LAR",
-    "kickoff": "2026-12-03T20:15:00-05:00",
-    "label": "Thursday, Dec 3 at 8:15 PM ET",
-    "network": "Prime Video"
+  {
+   "a": {
+    "m": "Tola",
+    "t": "Alien Awareness",
+    "s": 180.32,
+    "p": 121.76,
+    "lp": 180.32,
+    "togo": 0
+   },
+   "b": {
+    "m": "Erick",
+    "t": "King In The North",
+    "s": 167.56,
+    "p": 123.63,
+    "lp": 167.56,
+    "togo": 0
+   }
+  },
+  {
+   "a": {
+    "m": "Hoa",
+    "t": "Critical Chase Theory",
+    "s": 108.94,
+    "p": 132.49,
+    "lp": 108.94,
+    "togo": 0
+   },
+   "b": {
+    "m": "Dylan",
+    "t": "Carlie’s Headset",
+    "s": 90.74,
+    "p": 117.3,
+    "lp": 90.74,
+    "togo": 0
+   }
+  },
+  {
+   "a": {
+    "m": "David",
+    "t": "Drain the Swamp",
+    "s": 135.46,
+    "p": 125.71,
+    "lp": 135.46,
+    "togo": 0
+   },
+   "b": {
+    "m": "Wes",
+    "t": "MikeLee4 Prez",
+    "s": 85.34,
+    "p": 104.65,
+    "lp": 85.34,
+    "togo": 0
+   }
+  },
+  {
+   "a": {
+    "m": "Chris",
+    "t": "Maye the Force Be With You",
+    "s": 155.9,
+    "p": 126.9,
+    "lp": 155.9,
+    "togo": 0
+   },
+   "b": {
+    "m": "Matt",
+    "t": "San Diego Chillin’",
+    "s": 96.2,
+    "p": 103.52,
+    "lp": 96.2,
+    "togo": 0
+   }
+  },
+  {
+   "a": {
+    "m": "Zack",
+    "t": "Sewer Pigeons",
+    "s": 125.74,
+    "p": 122.61,
+    "lp": 125.74,
+    "togo": 0
+   },
+   "b": {
+    "m": "Adam",
+    "t": "Suck My Diggs",
+    "s": 99.12,
+    "p": 116.67,
+    "lp": 99.12,
+    "togo": 0
+   }
   }
+ ],
+ "bonus": {
+  "week": 12,
+  "nm": "Mr. Big Dick",
+  "cr": "Highest individual player score",
+  "actual": [
+   {
+    "who": "Jason",
+    "sub": "Jahmyr Gibbs",
+    "val": 50.2
+   },
+   {
+    "who": "Erick",
+    "sub": "Chuba Hubbard",
+    "val": 48
+   },
+   {
+    "who": "Tola",
+    "sub": "DeVonta Smith",
+    "val": 47
+   }
+  ],
+  "projected": [
+   {
+    "who": "Jason",
+    "sub": "Jahmyr Gibbs",
+    "val": 27.56
+   },
+   {
+    "who": "Erick",
+    "sub": "Jaxon Smith-Njigba",
+    "val": 25.48
+   },
+   {
+    "who": "Hoa",
+    "sub": "Joe Burrow",
+    "val": 22.79
+   }
+  ]
+ },
+ "nextWeek": 13,
+ "nextKickoff": "2026-12-03T20:15:00-05:00",
+ "nextKickoffLabel": "Thursday, Dec 3 · 8:15 PM ET",
+ "nextGame": {
+  "away": "KC",
+  "home": "LAR",
+  "kickoff": "2026-12-03T20:15:00-05:00",
+  "label": "Thursday, Dec 3 at 8:15 PM ET",
+  "network": "Prime Video"
+ }
 }

@@ -242,3 +242,22 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   Erick "needs a miracle from Bryce Young and Chuba Hubbard to catch Tola. Same game, longer odds." Closer: "Tonight Wes
   is the biggest Panthers fan alive, and David has never needed Bucky Irving more." Homepage live line: Jason watching
   Panthers-Bucs "as a man with nothing left to do". No labels, no CAPS.
+- **wk 12 recap** — "Nobody Was Watching Tola" (Mike Hunt, 634 words; no Week 12 preview ran Thanksgiving week, so no
+  lock to grade; chat export ends Oct 23, no chat accent). Opening: flat fact "more points this season than anybody in this
+  league but Chris, and a week ago he was ninth" → credit with a receipt from this space in August ("drafted, of all
+  things, well"), every offensive starter from his own draft, no trades all season → concession: Erick's real complaint,
+  highest losing score of the season and Omarion Hampton on his bench by a quarter point (bench what-if — second week
+  running, now spent) → "However." → most points scored against him, "Nobody." alone, Tola handed his own losing-score
+  record to Erick "in person" → wound aimed at the WRITER ("two punchlines from me and not one paragraph. That's on me.")
+  → verdict "Mark it down anyway: Alien Awareness makes the PLAYOFFS." (prediction to grade after wk 14). Awards: Smith and
+  Stevenson "outscored Wes's entire team by themselves"; Wes "four straight Sundays over 120, then a tight end who finished
+  below zero", no-lock line "the only record of his that held"; Jason's Gibbs bonus "before anybody cut the pie"
+  (Thanksgiving pie used up), Hubbard "the kind of week Erick had". Around: Dylan got "less than four points" from Josh
+  Allen after the Daniels trade; Hoa "the week's lowest winning score"; Daniels's seven "in that trade counts as winning";
+  Chris's fourth November trade "handed David the two men who beat Wes"; David "says this column predicts him too much";
+  Zack beat Adam with Chris's Bijan, "second time in seven meetings"; Drew "lost it by more than anybody"; the
+  commissioner second, "about where he likes to stop". Beer Mile: "Matt should worry most, and that's new", wk 14 Matt vs
+  Zack head to head, "Matt has beaten Zack ONCE in six tries". GOTW Hoa vs Adam, "the scrum at seven wins". Caps: PLAYOFFS,
+  ONCE. Imagery used up: "nobody was watching", the watched/unwatched pot. Hero: a saucepan steaming on a dark stovetop
+  (StockSnap, CC0) — the pot nobody watched boiled. Instagram: carousel hook on Tola from ninth to the playoff line;
+  award on Gibbs's Thanksgiving; Power Lines Tola up five to first.
