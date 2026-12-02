@@ -1,0 +1,64 @@
+{
+ "slug": "week-12-leader",
+ "label": "Hard Numbers",
+ "slides": [
+  {
+   "type": "hook",
+   "eyebrow": "Hard Numbers",
+   "stat": "9‑3",
+   "statSub": "Chris has the best record in the league",
+   "say": "Playoff spot clinched. A <b>97%</b> chance at the 1 seed.<br>Here's what the best record after Week 12 has been worth since 2021."
+  },
+  {
+   "type": "chips",
+   "title": "Best record after <em>Week 12</em>",
+   "chips": [
+    {"name": "Zack", "tag": "2021 · 11‑1 · 3rd"},
+    {"name": "Tola", "tag": "2022 · 9‑3 · 4th"},
+    {"name": "Jason", "tag": "2022 · 9‑3 · 3rd"},
+    {"name": "Wes", "tag": "2023 · 10‑2 · 4th"},
+    {"name": "Jason", "tag": "2024 · 10‑2 · 3rd"},
+    {"name": "Tola", "tag": "2025 · 9‑3 · 2nd"}
+   ],
+   "facts": [
+    {"k": "Leaders", "v": "6"},
+    {"k": "Lost in the semis", "v": "5"},
+    {"k": "Titles", "v": "0"}
+   ],
+   "kicker": "The closest anyone got: <b>Tola, 2025</b>. Lost the final to David by 28.22."
+  },
+  {
+   "type": "chips",
+   "title": "Where the champs <em>actually were</em>",
+   "chips": [
+    {"name": "Drew", "tag": "2021 · 8‑4"},
+    {"name": "Chris", "tag": "2022 · 8‑4"},
+    {"name": "Matt", "tag": "2023 · 6‑6"},
+    {"name": "David", "tag": "2024 · 7‑5"},
+    {"name": "David", "tag": "2025 · 8‑4"}
+   ],
+   "facts": [
+    {"k": "Best record by a champ", "v": "8‑4"},
+    {"k": "Champs who led", "v": "0"}
+   ],
+   "kicker": "Every title since 2021 went to a team chasing the leader. <b>Chris can't be 8‑4 anymore.</b>"
+  },
+  {
+   "type": "cards",
+   "title": "Chris has <em>seen both sides</em>",
+   "cards": [
+    {"who": "Chris", "name": "2022", "tag": "6 seed", "tone": "good", "ln": "8‑4 after Week 12, snuck in last, then beat <b>Jason, the 1 seed</b>, in the semis and won the whole thing."},
+    {"who": "Chris", "name": "2024", "tag": "2 seed", "tone": "bad", "ln": "Earned the bye. Lost his semifinal to Hoa by <b>0.64</b>."}
+   ],
+   "kicker": "He knows exactly how this goes. He used to be the problem."
+  },
+  {
+   "type": "hook",
+   "eyebrow": "The road in",
+   "stat": "2",
+   "statSub": "weeks left to sweat it",
+   "say": "Week 13: Drew, third in the league in points.<br>Week 14: <b>Wes</b>, who was 10‑2 in 2023 and finished 4th. He can tell Chris all about it."
+  }
+ ],
+ "tag": ["Chris"]
+}
