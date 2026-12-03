@@ -261,3 +261,22 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   ONCE. Imagery used up: "nobody was watching", the watched/unwatched pot. Hero: a saucepan steaming on a dark stovetop
   (StockSnap, CC0) — the pot nobody watched boiled. Instagram: carousel hook on Tola from ninth to the playoff line;
   award on Gibbs's Thanksgiving; Power Lines Tola up five to first.
+- **wk 13 preview** — "Sloppy Seconds" (Mike Hunt, 599 words incl. headers). Week 13 repeats Week 2's schedule pairing for
+  pairing — the RERUN frame (schedule "went back for seconds") is used up. Opening: flat fact "This Sunday is a rerun." →
+  credit "I'll give September its due: in Week 2, a loss costs you a Tuesday of jokes and nothing else." → "But." alone →
+  four men at 7-5 behind Chris paired off (Hoa–Adam, Jason–Wes), Tola/Dylan/Erick at .500 "waiting for somebody to trip"
+  → "Same games. Different prices." → verdict "Hoa needs his back. Mark it down: he GETS it." (prediction to grade Tuesday).
+  Devices: Adam leads everything "by one, and nobody notices until it's over"; loser "joins the .500 crowd"; Jason won
+  the September meeting "with the kind of score he'd prefer we not print" (commissioner hit); Wes "answers to a higher
+  authority than the commissioner, and he's still 2-6 against the commissioner", his lock elsewhere "tells you what he
+  thinks of his chances"; Matt the Beer Mile favorite, "not the race he signed up for in August", Tola "this column
+  already promised Tuesday" (wk 12 PLAYOFFS call, cited once — don't lap it); Dylan's 200 on David in Week 2 "still the
+  season high", David "gets him the last word"; Chris "the top seed in everything but ink", Drew "the last man Chris
+  wants to see in December"; Erick "needs it for the playoffs. Zack needs it for his shoes." / Zack "watches the Beer Mile
+  from a lawn chair" if he wins and Matt loses. Caps: GETS. Wes's object: the stolen nativity baby Jesus (plastic, light
+  bulb inside, "weighs about what a ham weighs"; Brother Dale on the county roads with a flashlight; back in March in a
+  laundry basket, Cowboys beach towel, note SORRY HE WAS COLD); "Book of Second Mangers"; the porch light; pick Hoa over
+  Adam — his first-ever lock (wk 2, lost), "What leaves comes back around." Homepage: title "Hoa and Adam, Take Two",
+  "nobody cared" preview, "settled before it starts" Beer Mile, "waiting for one of them to trip" bubble, Sewp 7.0 "the
+  most Zack way there is to make money". Hero: two sloppy joes on a wooden board, one behind the other, pickles and chips
+  (Openverse/rawpixel, CC0, "Sloppy Joe sandwich topped lettuce") — the seconds.
