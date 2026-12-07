@@ -280,3 +280,13 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   "nobody cared" preview, "settled before it starts" Beer Mile, "waiting for one of them to trip" bubble, Sewp 7.0 "the
   most Zack way there is to make money". Hero: two sloppy joes on a wooden board, one behind the other, pickles and chips
   (Openverse/rawpixel, CC0, "Sloppy Joe sandwich topped lettuce") — the seconds.
+- **wk 13 Monday Night Watch** (Mike Hunt, Dec 7; 869 characters signed; chat export ends Oct 23, so no chat accent).
+  Opening: Erick's season "comes down to one Seattle quarterback and his favorite receiver tonight" → "Erick isn't the
+  only one who should be watching". Devices: "Most of the league already knows where it stands." one-line roll call
+  (Hoa won the GOTW, Wes beat the commissioner, "tied for second"; Chris lost to Drew, "still a game clear"); Matt
+  started Deebo Samuel "who'd been ruled out, and Tola took it from there"; pivot "Cowboys-Seahawks is all that's
+  left, and Zack is already done."; Erick needs "about 42" from Darnold and Smith-Njigba (the only number), hit = "the
+  scrum for the last playoff spots", miss = Matt "clinched last place with a week to spare"; Dylan needs "a monster
+  night from his Cowboys kicker" → "Kickers have done stranger things. Not many." Closer: "For one night, Matt is a Sam
+  Darnold guy." Homepage live line: Adam "needed Jaylen Warren to be everyone, and Warren settled for being Jaylen
+  Warren." No labels, no CAPS.
