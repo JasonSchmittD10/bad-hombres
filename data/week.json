@@ -1,115 +1,115 @@
 {
   "week": 13,
   "status": "live",
-  "updated": "2026-12-04T00:24:11-05:00",
+  "updated": "2026-12-06T19:24:16-05:00",
   "note": "Yahoo projections scraped from the league's team pages. Same shape as /api/scoreboard. See scripts/UPDATE_WEEK.md.",
   "matchups": [
     {
       "a": {
         "m": "Jason",
         "t": "Pull-Out Game Weak",
-        "s": 15.0,
-        "p": 134.27,
-        "lp": 134.9,
-        "togo": 8
+        "s": 95.1,
+        "p": 133.82,
+        "lp": 95.1,
+        "togo": 0
       },
       "b": {
         "m": "Wes",
         "t": "MikeLee4 Prez",
-        "s": 12.0,
-        "p": 111.09,
-        "lp": 112.89,
-        "togo": 8
+        "s": 143.0,
+        "p": 110.49,
+        "lp": 169.09,
+        "togo": 4
       }
     },
     {
       "a": {
         "m": "Tola",
         "t": "Alien Awareness",
-        "s": 0.0,
-        "p": 131.94,
-        "lp": 131.94,
-        "togo": 9
+        "s": 135.76,
+        "p": 132.5,
+        "lp": 137.22,
+        "togo": 3
       },
       "b": {
         "m": "Matt",
         "t": "San Diego Chillin’",
-        "s": 0.0,
-        "p": 96.86,
-        "lp": 96.86,
-        "togo": 9
+        "s": 32.1,
+        "p": 87.57,
+        "lp": 41.71,
+        "togo": 2
       }
     },
     {
       "a": {
         "m": "Hoa",
         "t": "Critical Chase Theory",
-        "s": 0.0,
-        "p": 123.32,
-        "lp": 123.32,
-        "togo": 9
+        "s": 105.34,
+        "p": 122.51,
+        "lp": 120.39,
+        "togo": 2
       },
       "b": {
         "m": "Adam",
         "t": "Suck My Diggs",
-        "s": 2.5,
-        "p": 128.67,
-        "lp": 118.31,
-        "togo": 8
+        "s": 80.02,
+        "p": 130.02,
+        "lp": 94.27,
+        "togo": 3
       }
     },
     {
       "a": {
         "m": "David",
         "t": "Drain the Swamp",
-        "s": 13.2,
-        "p": 132.99,
-        "lp": 129.36,
-        "togo": 8
+        "s": 132.6,
+        "p": 134.39,
+        "lp": 149.31,
+        "togo": 1
       },
       "b": {
         "m": "Dylan",
         "t": "Carlie’s Headset",
-        "s": 25.4,
-        "p": 120.49,
-        "lp": 116.03,
-        "togo": 7
+        "s": 101.98,
+        "p": 119.77,
+        "lp": 111.22,
+        "togo": 2
       }
     },
     {
       "a": {
         "m": "Drew",
         "t": "I Stand with Jordon",
-        "s": 0.0,
-        "p": 121.77,
-        "lp": 121.77,
-        "togo": 9
+        "s": 123.56,
+        "p": 125.04,
+        "lp": 143.06,
+        "togo": 2
       },
       "b": {
         "m": "Chris",
         "t": "Maye the Force Be With You",
-        "s": 9.2,
-        "p": 104.77,
-        "lp": 99.88,
-        "togo": 7
+        "s": 59.16,
+        "p": 114.68,
+        "lp": 87.45,
+        "togo": 4
       }
     },
     {
       "a": {
         "m": "Erick",
         "t": "King In The North",
-        "s": 0.0,
-        "p": 131.6,
-        "lp": 131.6,
-        "togo": 9
+        "s": 58.9,
+        "p": 131.75,
+        "lp": 115.48,
+        "togo": 6
       },
       "b": {
         "m": "Zack",
         "t": "Sewer Pigeons",
-        "s": 0.0,
-        "p": 106.62,
-        "lp": 106.62,
-        "togo": 9
+        "s": 108.7,
+        "p": 103.33,
+        "lp": 108.7,
+        "togo": 0
       }
     }
   ],
@@ -119,47 +119,47 @@
     "cr": "Highest-scoring team to still take an L",
     "actual": [
       {
-        "who": "David",
-        "sub": "lost to Dylan",
-        "val": 13.2
+        "who": "Dylan",
+        "sub": "lost to David",
+        "val": 101.98
       },
       {
-        "who": "Wes",
-        "sub": "lost to Jason",
-        "val": 12
+        "who": "Jason",
+        "sub": "lost to Wes",
+        "val": 95.1
       },
       {
-        "who": "Matt",
-        "sub": "lost to Tola",
-        "val": 0
+        "who": "Adam",
+        "sub": "lost to Hoa",
+        "val": 80.02
       }
     ],
     "projected": [
       {
         "who": "Hoa",
         "sub": "lost to Adam",
-        "val": 123.32
+        "val": 122.51
       },
       {
         "who": "Dylan",
         "sub": "lost to David",
-        "val": 120.49
+        "val": 119.77
       },
       {
-        "who": "Wes",
-        "sub": "lost to Jason",
-        "val": 111.09
+        "who": "Chris",
+        "sub": "lost to Drew",
+        "val": 114.68
       }
     ]
   },
   "nextWeek": 13,
-  "nextKickoff": "2026-12-03T20:15:00-05:00",
+  "nextKickoff": "2026-12-06T20:20:00-05:00",
   "nextKickoffLabel": "Thursday, Dec 3 · 8:15 PM ET",
   "nextGame": {
-    "away": "DET",
-    "home": "ATL",
-    "kickoff": "2026-12-06T13:00:00-05:00",
-    "label": "Sunday, Dec 6 at 1:00 PM ET",
-    "network": "CBS"
+    "away": "HOU",
+    "home": "PIT",
+    "kickoff": "2026-12-06T20:20:00-05:00",
+    "label": "Sunday, Dec 6 at 8:20 PM ET",
+    "network": "NBC"
   }
 }
