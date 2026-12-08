@@ -3,7 +3,7 @@
   "wes": {
     "bit": "Pastor Wes's Lock of the Week",
     "record": {
-      "w": 4,
+      "w": 5,
       "l": 6
     },
     "locks": [
@@ -65,7 +65,7 @@
       {
         "week": 13,
         "pick": "Hoa over Adam",
-        "result": null,
+        "result": "W",
         "quote": "Come March he turned up on the church steps in a laundry basket, wrapped in a Cowboys beach towel."
       }
     ]
@@ -144,6 +144,12 @@
         "index": -3,
         "paRank": 8,
         "standingsRank": 11
+      },
+      {
+        "week": 13,
+        "index": -2,
+        "paRank": 9,
+        "standingsRank": 11
       }
     ]
   },
@@ -218,6 +224,12 @@
       "week": 13,
       "a": "Hoa",
       "b": "Adam",
+      "reason": "The playoff line"
+    },
+    {
+      "week": 14,
+      "a": "Jason",
+      "b": "David",
       "reason": "The playoff line"
     }
   ]

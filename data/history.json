@@ -53,12 +53,12 @@
     "ADA": {
       "name": "Adam",
       "w": 35,
-      "l": 47,
+      "l": 48,
       "t": 0,
-      "g": 82,
-      "pct": 0.427,
-      "avg": 113.83,
-      "avgPa": 119.62,
+      "g": 83,
+      "pct": 0.422,
+      "avg": 113.59,
+      "avgPa": 119.5,
       "highs": 3,
       "weeksTop": 2,
       "high": {
@@ -80,10 +80,10 @@
         {
           "y": 2026,
           "w": 7,
-          "l": 5,
+          "l": 6,
           "t": 0,
-          "avg": 118.94,
-          "pa": 114.56,
+          "avg": 117.04,
+          "pa": 114.2,
           "finish": null,
           "po": null
         },
@@ -183,7 +183,7 @@
         },
         "Hoa": {
           "w": 5,
-          "l": 4,
+          "l": 5,
           "t": 0
         },
         "Jason": {
@@ -219,8 +219,8 @@
         "avg": 12,
         "avgPa": 2,
         "high": 12,
-        "low": 11,
-        "blowout": 3
+        "low": 10,
+        "blowout": 4
       },
       "bio": "Has posted the lowest point totals the last few years yet somehow keeps dodging last place. Consistently one of the worst managers in the league — and never met a bad bet he didn't like.",
       "team": "Suck My Diggs",
@@ -233,14 +233,14 @@
     "CHR": {
       "name": "Chris",
       "w": 45,
-      "l": 37,
+      "l": 38,
       "t": 0,
-      "g": 82,
-      "pct": 0.549,
-      "avg": 119.89,
-      "avgPa": 118.98,
+      "g": 83,
+      "pct": 0.542,
+      "avg": 119.32,
+      "avgPa": 119.31,
       "highs": 3,
-      "weeksTop": 9,
+      "weeksTop": 10,
       "high": {
         "v": 184.9,
         "y": 2024,
@@ -260,10 +260,10 @@
         {
           "y": 2026,
           "w": 9,
-          "l": 3,
+          "l": 4,
           "t": 0,
-          "avg": 133.15,
-          "pa": 108.08,
+          "avg": 128.45,
+          "pa": 111.04,
           "finish": null,
           "po": null
         },
@@ -348,7 +348,7 @@
         },
         "Drew": {
           "w": 2,
-          "l": 4,
+          "l": 5,
           "t": 0
         },
         "Dylan": {
@@ -394,13 +394,13 @@
       },
       "rank": {
         "pct": 5,
-        "highs": 10,
-        "weeksTop": 6,
-        "avg": 8,
+        "highs": 11,
+        "weeksTop": 4,
+        "avg": 9,
         "avgPa": 1,
         "high": 9,
-        "low": 12,
-        "blowout": 2
+        "low": 11,
+        "blowout": 3
       },
       "bio": "The 2022 champion and everyone's favorite to mess with. Sports a hairstyle best described as a bird's nest. Loves firing off ridiculous trade offers and is working with David Hurst to overthrow the commissioner.",
       "team": "Mighty Marvin Power Rangers",
@@ -413,13 +413,13 @@
     },
     "DAV": {
       "name": "David",
-      "w": 47,
+      "w": 48,
       "l": 35,
       "t": 0,
-      "g": 82,
-      "pct": 0.573,
-      "avg": 129.1,
-      "avgPa": 123.95,
+      "g": 83,
+      "pct": 0.578,
+      "avg": 129.46,
+      "avgPa": 123.73,
       "highs": 15,
       "weeksTop": 5,
       "high": {
@@ -440,11 +440,11 @@
       "season": [
         {
           "y": 2026,
-          "w": 5,
+          "w": 6,
           "l": 7,
           "t": 0,
-          "avg": 122.36,
-          "pa": 129.87,
+          "avg": 125.18,
+          "pa": 128.03,
           "finish": null,
           "po": null
         },
@@ -533,7 +533,7 @@
           "t": 0
         },
         "Dylan": {
-          "w": 3,
+          "w": 4,
           "l": 4,
           "t": 0
         },
@@ -577,11 +577,11 @@
         "pct": 2,
         "highs": 1,
         "weeksTop": 7,
-        "avg": 3,
-        "avgPa": 6,
+        "avg": 2,
+        "avgPa": 7,
         "high": 7,
         "low": 3,
-        "blowout": 4
+        "blowout": 5
       },
       "bio": "Back-to-back champion (2024 &amp; 2025). Really smart, really talented — and, having already won it all, still leading a campaign to replace Commissioner Jason with Chris Dambro. A genuine threat, on the field and in the group chat.",
       "team": "Drain the Swamp",
@@ -593,13 +593,13 @@
     },
     "DRE": {
       "name": "Drew",
-      "w": 45,
+      "w": 46,
       "l": 37,
       "t": 0,
-      "g": 82,
-      "pct": 0.549,
-      "avg": 129.41,
-      "avgPa": 124.66,
+      "g": 83,
+      "pct": 0.554,
+      "avg": 129.62,
+      "avgPa": 124.03,
       "highs": 8,
       "weeksTop": 12,
       "high": {
@@ -613,18 +613,18 @@
         "opp": "Hoa"
       },
       "blowout": {
-        "v": 69.88,
-        "y": 2024,
-        "opp": "Zack"
+        "v": 74.4,
+        "y": 2026,
+        "opp": "Chris"
       },
       "season": [
         {
           "y": 2026,
-          "w": 5,
+          "w": 6,
           "l": 7,
           "t": 0,
-          "avg": 129.78,
-          "pa": 126.63,
+          "avg": 131.06,
+          "pa": 122.44,
           "finish": null,
           "po": null
         },
@@ -703,7 +703,7 @@
           "t": 0
         },
         "Chris": {
-          "w": 4,
+          "w": 5,
           "l": 2,
           "t": 0
         },
@@ -754,11 +754,11 @@
         }
       },
       "rank": {
-        "pct": 4,
+        "pct": 3,
         "highs": 4,
         "weeksTop": 3,
-        "avg": 2,
-        "avgPa": 10,
+        "avg": 1,
+        "avgPa": 9,
         "high": 11,
         "low": 4,
         "blowout": 10
@@ -775,12 +775,12 @@
     "DYL": {
       "name": "Dylan",
       "w": 29,
-      "l": 53,
+      "l": 54,
       "t": 0,
-      "g": 82,
-      "pct": 0.354,
-      "avg": 115.83,
-      "avgPa": 121.94,
+      "g": 83,
+      "pct": 0.349,
+      "avg": 115.71,
+      "avgPa": 122.39,
       "highs": 3,
       "weeksTop": 1,
       "high": {
@@ -802,10 +802,10 @@
         {
           "y": 2026,
           "w": 6,
-          "l": 6,
+          "l": 7,
           "t": 0,
-          "avg": 128.61,
-          "pa": 123.06,
+          "avg": 126.87,
+          "pa": 125.83,
           "finish": null,
           "po": null
         },
@@ -886,7 +886,7 @@
         },
         "David": {
           "w": 4,
-          "l": 3,
+          "l": 4,
           "t": 0
         },
         "Drew": {
@@ -932,13 +932,13 @@
       },
       "rank": {
         "pct": 12,
-        "highs": 9,
+        "highs": 10,
         "weeksTop": 11,
         "avg": 11,
         "avgPa": 4,
         "high": 5,
-        "low": 10,
-        "blowout": 8
+        "low": 9,
+        "blowout": 9
       },
       "bio": "Finished last twice (2022 and 2024) and never fulfilled the punishment — so everyone still gives him shit about it. Rightfully so.",
       "team": "Rags-To-Richardson",
@@ -951,12 +951,12 @@
     "ERI": {
       "name": "Erick",
       "w": 46,
-      "l": 36,
+      "l": 37,
       "t": 0,
-      "g": 82,
-      "pct": 0.561,
-      "avg": 125.69,
-      "avgPa": 124.28,
+      "g": 83,
+      "pct": 0.554,
+      "avg": 125.1,
+      "avgPa": 124.1,
       "highs": 8,
       "weeksTop": 0,
       "high": {
@@ -965,8 +965,8 @@
         "opp": "Drew"
       },
       "low": {
-        "v": 81.36,
-        "y": 2024,
+        "v": 77.18,
+        "y": 2026,
         "opp": "Zack"
       },
       "blowout": {
@@ -978,10 +978,10 @@
         {
           "y": 2026,
           "w": 6,
-          "l": 6,
+          "l": 7,
           "t": 0,
-          "avg": 124.42,
-          "pa": 127.36,
+          "avg": 120.78,
+          "pa": 125.92,
           "finish": null,
           "po": null
         },
@@ -1106,18 +1106,18 @@
         },
         "Zack": {
           "w": 5,
-          "l": 4,
+          "l": 5,
           "t": 0
         }
       },
       "rank": {
-        "pct": 3,
+        "pct": 4,
         "highs": 5,
         "weeksTop": 12,
-        "avg": 6,
-        "avgPa": 7,
+        "avg": 5,
+        "avgPa": 10,
         "high": 4,
-        "low": 1,
+        "low": 2,
         "blowout": 12
       },
       "bio": "The 2020 champion who got absolutely destroyed by injuries this year. Also loves to roast the commissioner at every opportunity.",
@@ -1130,13 +1130,13 @@
     },
     "HOA": {
       "name": "Hoa",
-      "w": 41,
+      "w": 42,
       "l": 41,
       "t": 0,
-      "g": 82,
-      "pct": 0.5,
-      "avg": 125.86,
-      "avgPa": 126.6,
+      "g": 83,
+      "pct": 0.506,
+      "avg": 125.66,
+      "avgPa": 126.21,
       "highs": 10,
       "weeksTop": 3,
       "high": {
@@ -1157,11 +1157,11 @@
       "season": [
         {
           "y": 2026,
-          "w": 7,
+          "w": 8,
           "l": 5,
           "t": 0,
-          "avg": 124.78,
-          "pa": 119.46,
+          "avg": 123.63,
+          "pa": 117.52,
           "finish": null,
           "po": null
         },
@@ -1235,7 +1235,7 @@
       },
       "vs": {
         "Adam": {
-          "w": 4,
+          "w": 5,
           "l": 5,
           "t": 0
         },
@@ -1294,11 +1294,11 @@
         "pct": 7,
         "highs": 3,
         "weeksTop": 9,
-        "avg": 5,
+        "avg": 4,
         "avgPa": 12,
         "high": 1,
-        "low": 9,
-        "blowout": 7
+        "low": 8,
+        "blowout": 8
       },
       "bio": "Loves his kicker more than any man should. Reliably finishes middle of the pack, year after year — and is the only manager who has never finished last.",
       "team": "Koo Klutch Klan",
@@ -1312,12 +1312,12 @@
     "JAS": {
       "name": "Jason",
       "w": 50,
-      "l": 32,
+      "l": 33,
       "t": 0,
-      "g": 82,
-      "pct": 0.61,
-      "avg": 129.71,
-      "avgPa": 122.49,
+      "g": 83,
+      "pct": 0.602,
+      "avg": 129.29,
+      "avgPa": 122.99,
       "highs": 6,
       "weeksTop": 12,
       "high": {
@@ -1339,10 +1339,10 @@
         {
           "y": 2026,
           "w": 7,
-          "l": 5,
+          "l": 6,
           "t": 0,
-          "avg": 128.45,
-          "pa": 120.25,
+          "avg": 125.89,
+          "pa": 123.57,
           "finish": null,
           "po": null
         },
@@ -1462,7 +1462,7 @@
         },
         "Wes": {
           "w": 6,
-          "l": 2,
+          "l": 3,
           "t": 0
         },
         "Zack": {
@@ -1475,11 +1475,11 @@
         "pct": 1,
         "highs": 7,
         "weeksTop": 2,
-        "avg": 1,
+        "avg": 3,
         "avgPa": 5,
         "high": 3,
-        "low": 2,
-        "blowout": 9
+        "low": 1,
+        "blowout": 11
       },
       "bio": "The Commissioner. Everyone loves to hate on him. Has consistently finished near the top but has never won it outright — the streak lives on after a 3rd-place finish in 2025.",
       "team": "Amon Ra Doggin",
@@ -1493,12 +1493,12 @@
     "MAT": {
       "name": "Matt",
       "w": 38,
-      "l": 44,
+      "l": 45,
       "t": 0,
-      "g": 82,
-      "pct": 0.463,
-      "avg": 125.88,
-      "avgPa": 125.48,
+      "g": 83,
+      "pct": 0.458,
+      "avg": 124.75,
+      "avgPa": 125.69,
       "highs": 11,
       "weeksTop": 5,
       "high": {
@@ -1507,9 +1507,9 @@
         "opp": "Erick"
       },
       "low": {
-        "v": 62.21,
-        "y": 2021,
-        "opp": "David"
+        "v": 32.4,
+        "y": 2026,
+        "opp": "Tola"
       },
       "blowout": {
         "v": 107.12,
@@ -1520,10 +1520,10 @@
         {
           "y": 2026,
           "w": 3,
-          "l": 9,
+          "l": 10,
           "t": 0,
-          "avg": 110.4,
-          "pa": 132.99,
+          "avg": 104.4,
+          "pa": 133.77,
           "finish": null,
           "po": null
         },
@@ -1638,7 +1638,7 @@
         },
         "Tola": {
           "w": 3,
-          "l": 6,
+          "l": 7,
           "t": 0
         },
         "Wes": {
@@ -1656,11 +1656,11 @@
         "pct": 9,
         "highs": 2,
         "weeksTop": 8,
-        "avg": 4,
+        "avg": 6,
         "avgPa": 11,
         "high": 6,
-        "low": 8,
-        "blowout": 1
+        "low": 12,
+        "blowout": 2
       },
       "bio": "2023 champion. Lives out in California and is, by all accounts, a total badass.",
       "team": "San Diego Chillin'",
@@ -1672,13 +1672,13 @@
     },
     "TOL": {
       "name": "Tola",
-      "w": 43,
+      "w": 44,
       "l": 39,
       "t": 0,
-      "g": 82,
-      "pct": 0.524,
-      "avg": 123.51,
-      "avgPa": 124.34,
+      "g": 83,
+      "pct": 0.53,
+      "avg": 123.75,
+      "avgPa": 123.23,
       "highs": 7,
       "weeksTop": 9,
       "high": {
@@ -1692,18 +1692,18 @@
         "opp": "David"
       },
       "blowout": {
-        "v": 68.27,
-        "y": 2022,
-        "opp": "Adam"
+        "v": 110.66,
+        "y": 2026,
+        "opp": "Matt"
       },
       "season": [
         {
           "y": 2026,
-          "w": 6,
+          "w": 7,
           "l": 6,
           "t": 0,
-          "avg": 130.54,
-          "pa": 134.22,
+          "avg": 131.5,
+          "pa": 126.39,
           "finish": null,
           "po": null
         },
@@ -1817,7 +1817,7 @@
           "t": 0
         },
         "Matt": {
-          "w": 6,
+          "w": 7,
           "l": 3,
           "t": 0
         },
@@ -1835,12 +1835,12 @@
       "rank": {
         "pct": 6,
         "highs": 6,
-        "weeksTop": 5,
+        "weeksTop": 6,
         "avg": 7,
-        "avgPa": 8,
+        "avgPa": 6,
         "high": 2,
         "low": 5,
-        "blowout": 11
+        "blowout": 1
       },
       "bio": "Has historically made some genuinely terrible picks but somehow does well anyway. Better than his draft board deserves — though the 2021 basement is still on his record.",
       "team": "#MyLenovoCenter",
@@ -1852,14 +1852,14 @@
     },
     "WES": {
       "name": "Wes",
-      "w": 38,
+      "w": 39,
       "l": 44,
       "t": 0,
-      "g": 82,
-      "pct": 0.463,
-      "avg": 119.87,
-      "avgPa": 120.02,
-      "highs": 3,
+      "g": 83,
+      "pct": 0.47,
+      "avg": 120.39,
+      "avgPa": 119.72,
+      "highs": 4,
       "weeksTop": 10,
       "high": {
         "v": 181.35,
@@ -1879,11 +1879,11 @@
       "season": [
         {
           "y": 2026,
-          "w": 7,
+          "w": 8,
           "l": 5,
           "t": 0,
-          "avg": 115.0,
-          "pa": 117.19,
+          "avg": 118.72,
+          "pa": 115.49,
           "finish": null,
           "po": null
         },
@@ -1992,7 +1992,7 @@
           "t": 0
         },
         "Jason": {
-          "w": 2,
+          "w": 3,
           "l": 6,
           "t": 0
         },
@@ -2014,13 +2014,13 @@
       },
       "rank": {
         "pct": 8,
-        "highs": 11,
-        "weeksTop": 4,
-        "avg": 9,
+        "highs": 9,
+        "weeksTop": 5,
+        "avg": 8,
         "avgPa": 3,
         "high": 10,
         "low": 6,
-        "blowout": 6
+        "blowout": 7
       },
       "bio": "Pastor Reverend Wes — college pastor to many people in the league. Lives out in Texas and is the certified “dad” of the group. Finished last in 2025 at 4-10, losing the tiebreaker to Hoa on points — and therefore owes the league the 9/9/9 Challenge.",
       "team": "MikeLee4 Prez",
@@ -2033,13 +2033,13 @@
     },
     "ZAC": {
       "name": "Zack",
-      "w": 35,
+      "w": 36,
       "l": 47,
       "t": 0,
-      "g": 82,
-      "pct": 0.427,
-      "avg": 118.33,
-      "avgPa": 124.53,
+      "g": 83,
+      "pct": 0.434,
+      "avg": 118.21,
+      "avgPa": 123.96,
       "highs": 5,
       "weeksTop": 14,
       "high": {
@@ -2060,11 +2060,11 @@
       "season": [
         {
           "y": 2026,
-          "w": 4,
+          "w": 5,
           "l": 8,
           "t": 0,
-          "avg": 107.31,
-          "pa": 120.08,
+          "avg": 107.42,
+          "pa": 116.78,
           "finish": null,
           "po": null
         },
@@ -2163,7 +2163,7 @@
           "t": 0
         },
         "Erick": {
-          "w": 4,
+          "w": 5,
           "l": 5,
           "t": 0
         },
@@ -2198,10 +2198,10 @@
         "highs": 8,
         "weeksTop": 1,
         "avg": 10,
-        "avgPa": 9,
+        "avgPa": 8,
         "high": 8,
         "low": 7,
-        "blowout": 5
+        "blowout": 6
       },
       "bio": "Finished last in 2023 with a 1-13 campaign — the worst record in recorded league history. Extremely active in the shit-talk department and just trying, desperately, to stay out of the basement.",
       "team": "Sewer Pigeons",

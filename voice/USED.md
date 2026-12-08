@@ -290,3 +290,24 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   night from his Cowboys kicker" → "Kickers have done stranger things. Not many." Closer: "For one night, Matt is a Sam
   Darnold guy." Homepage live line: Adam "needed Jaylen Warren to be everyone, and Warren settled for being Jaylen
   Warren." No labels, no CAPS.
+- **wk 13 recap** — "Matt Couldn't Get It Up" (Mike Hunt, 675 words; chat export ends Oct 23, no chat accent). Opening:
+  flat fact — Matt's 32, "the fewest anybody has put up since this league started keeping a record book", lost to Tola
+  "by more than anybody has ever lost to anybody" → credit: the two worst beatings before Sunday were Matt's from the
+  winning side (Adam 2024, the commissioner 2023, then the commissioner again in the final) → concession: the Allen-for-
+  Daniels trade, "A quarterback for a quarterback. People do it every fall." → "However." → "one race left… staying off
+  the track"; Daniels and his running back "less than a POINT apiece" → personal wound: Mike's overnights at a 1,000-watt
+  station in Kokomo "that's a mattress store now", transmitter quit mid-farm-report, six hours of dead air (Kokomo, the
+  mattress store and dead air are used up) → verdict "Matt, I have NOW." alone. Caps: POINT, NOW. No prediction.
+  Awards: Wes "last in this league a year ago", season high hung on the commissioner, who "couldn't crack a hundred and
+  slid from second to fifth"; lock graded there (Hoa over Adam, same pick as his first lock, won, 5-6); Matt benched Henry
+  and Taylor, both zero, "the two calls he got right"; Sewp 7.0 "named for the unluckiest man in the league" to "the man
+  David beat by fifty", Dylan's third check, most banked. Around: Zack's shoes payoff ("the shoes can go back in the box",
+  off the Beer Mile for good — shoes bit now spent); Erick's career-low "in the one week he couldn't afford it"; Chris
+  still first, "sends eleven men to reread the by-laws", Drew 5-2 vs Chris; Hoa call vindicated once ("which I mention
+  only because nobody else is going to"), Adam "holding the last playoff chair with both hands"; Dylan's Week 2 200 on
+  David answered, "a season that looked finished at Thanksgiving". Beer Mile: "Matt did all the worrying for them",
+  Matt–Zack "an exhibition now", "pride, which this league has never once paid out on". GOTW Jason vs David, "A win puts
+  the commissioner in", "a man with two rings". Hero: yellow tulips drooping over a white vase on a nightstand, fallen
+  petals (Openverse / wordpress.org photos, CC0). Instagram: carousel hook "lowest score this league has ever recorded",
+  Wes "saved his best Sunday of the season for the commissioner", Chris "quietest Sunday of the year… still holds first,
+  by a game"; award "Get this: 105.88 and still lost"; Power Lines Drew up three to first, David up three, Matt last.
