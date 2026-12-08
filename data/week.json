@@ -1,7 +1,7 @@
 {
   "week": 13,
   "status": "live",
-  "updated": "2026-12-07T00:24:17-05:00",
+  "updated": "2026-12-08T00:23:28-05:00",
   "note": "Yahoo projections scraped from the league's team pages. Same shape as /api/scoreboard. See scripts/UPDATE_WEEK.md.",
   "matchups": [
     {
@@ -9,17 +9,17 @@
         "m": "Jason",
         "t": "Pull-Out Game Weak",
         "s": 95.1,
-        "p": 133.82,
+        "p": 134.06,
         "lp": 95.1,
         "togo": 0
       },
       "b": {
         "m": "Wes",
         "t": "MikeLee4 Prez",
-        "s": 142.9,
-        "p": 110.49,
-        "lp": 167.43,
-        "togo": 2
+        "s": 163.42,
+        "p": 110.27,
+        "lp": 163.42,
+        "togo": 0
       }
     },
     {
@@ -27,7 +27,7 @@
         "m": "Tola",
         "t": "Alien Awareness",
         "s": 143.06,
-        "p": 132.52,
+        "p": 132.58,
         "lp": 143.06,
         "togo": 0
       },
@@ -35,7 +35,7 @@
         "m": "Matt",
         "t": "San Diego Chillin’",
         "s": 32.4,
-        "p": 87.39,
+        "p": 87.27,
         "lp": 32.4,
         "togo": 0
       }
@@ -45,7 +45,7 @@
         "m": "Hoa",
         "t": "Critical Chase Theory",
         "s": 109.84,
-        "p": 122.42,
+        "p": 122.13,
         "lp": 109.84,
         "togo": 0
       },
@@ -53,7 +53,7 @@
         "m": "Adam",
         "t": "Suck My Diggs",
         "s": 94.22,
-        "p": 129.86,
+        "p": 129.73,
         "lp": 94.22,
         "togo": 0
       }
@@ -62,52 +62,52 @@
       "a": {
         "m": "David",
         "t": "Drain the Swamp",
-        "s": 132.6,
-        "p": 134.73,
-        "lp": 149.34,
-        "togo": 1
+        "s": 159.1,
+        "p": 133.83,
+        "lp": 159.1,
+        "togo": 0
       },
       "b": {
         "m": "Dylan",
         "t": "Carlie’s Headset",
-        "s": 101.98,
-        "p": 119.66,
-        "lp": 110.57,
-        "togo": 1
+        "s": 105.88,
+        "p": 119.69,
+        "lp": 105.88,
+        "togo": 0
       }
     },
     {
       "a": {
         "m": "Drew",
         "t": "I Stand with Jordon",
-        "s": 123.56,
-        "p": 124.94,
-        "lp": 142.53,
-        "togo": 1
+        "s": 146.46,
+        "p": 124.85,
+        "lp": 146.46,
+        "togo": 0
       },
       "b": {
         "m": "Chris",
         "t": "Maye the Force Be With You",
-        "s": 59.16,
-        "p": 114.54,
-        "lp": 86.6,
-        "togo": 2
+        "s": 72.06,
+        "p": 114.44,
+        "lp": 72.06,
+        "togo": 0
       }
     },
     {
       "a": {
         "m": "Erick",
         "t": "King In The North",
-        "s": 66.7,
-        "p": 131.54,
-        "lp": 112.59,
-        "togo": 2
+        "s": 77.18,
+        "p": 131.53,
+        "lp": 77.18,
+        "togo": 0
       },
       "b": {
         "m": "Zack",
         "t": "Sewer Pigeons",
         "s": 108.7,
-        "p": 103.05,
+        "p": 103.08,
         "lp": 108.7,
         "togo": 0
       }
@@ -121,7 +121,7 @@
       {
         "who": "Dylan",
         "sub": "lost to David",
-        "val": 101.98
+        "val": 105.88
       },
       {
         "who": "Jason",
@@ -138,17 +138,17 @@
       {
         "who": "Hoa",
         "sub": "lost to Adam",
-        "val": 122.42
+        "val": 122.13
       },
       {
         "who": "Dylan",
         "sub": "lost to David",
-        "val": 119.66
+        "val": 119.69
       },
       {
         "who": "Chris",
         "sub": "lost to Drew",
-        "val": 114.54
+        "val": 114.44
       }
     ]
   },
@@ -156,10 +156,10 @@
   "nextKickoff": "2026-12-07T20:15:00-05:00",
   "nextKickoffLabel": "Thursday, Dec 3 · 8:15 PM ET",
   "nextGame": {
-    "away": "DAL",
-    "home": "SEA",
-    "kickoff": "2026-12-07T20:15:00-05:00",
-    "label": "Monday, Dec 7 at 8:15 PM ET",
-    "network": "ESPN"
+    "away": "MIN",
+    "home": "NE",
+    "kickoff": "2026-12-10T20:15:00-05:00",
+    "label": "Thursday, Dec 10 at 8:15 PM ET",
+    "network": "Prime Video"
   }
 }
