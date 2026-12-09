@@ -1,0 +1,159 @@
+{
+ "slug": "seven-for-three",
+ "label": "Hard Numbers",
+ "slides": [
+  {
+   "type": "hook",
+   "eyebrow": "Hard Numbers · Week 14",
+   "stat": "7 for 3",
+   "statSub": "teams alive · spots left",
+   "say": "One week left in the regular season. Chris, Hoa and Wes are in.<br>Seven teams are fighting over the <b>last three seats</b>.",
+   "statSize": 200
+  },
+  {
+   "type": "cards",
+   "title": "Win and <em>you're in</em>",
+   "cards": [
+    {
+     "who": "Jason",
+     "name": "Jason · 7‑6",
+     "tag": "57%",
+     "tone": "good",
+     "ln": "Plays David. Win, he's in. Lose, it goes to points."
+    },
+    {
+     "who": "Tola",
+     "name": "Tola · 7‑6",
+     "tag": "89%",
+     "tone": "good",
+     "ln": "Plays Drew. Lose, and he still has the <b>most points in the league</b>. That's the tiebreaker."
+    },
+    {
+     "who": "Adam",
+     "name": "Adam · 7‑6",
+     "tag": "41%",
+     "tone": "good",
+     "ln": "Plays Dylan. Lose, and he's 7‑7 with the <b>fewest points</b> of anyone still alive."
+    }
+   ],
+   "kicker": "Playoff odds from 20,000 simulations of Week 14."
+  },
+  {
+   "type": "cards",
+   "title": "Win and <em>wait</em>",
+   "cards": [
+    {
+     "who": "David",
+     "name": "David · 6‑7",
+     "tag": "23%",
+     "tone": "bad",
+     "ln": "Plays Jason. Win, and he's 7‑7 and counting points."
+    },
+    {
+     "who": "Drew",
+     "name": "Drew · 6‑7",
+     "tag": "48%",
+     "tone": "bad",
+     "ln": "Plays Tola. <b>Second in the league in points</b>, and 6‑7 anyway."
+    },
+    {
+     "who": "Dylan",
+     "name": "Dylan · 6‑7",
+     "tag": "41%",
+     "tone": "bad",
+     "ln": "Plays Adam. Win, and he's 7‑7 with more points than Adam, Jason or David."
+    }
+   ],
+   "kicker": "Erick is alive too. He needs to beat Hoa, then a <b>miracle on points</b>."
+  },
+  {
+   "type": "chips",
+   "title": "The final week <em>since 2021</em>",
+   "chips": [
+    {
+     "name": "2021",
+     "tag": "6 alive for 3"
+    },
+    {
+     "name": "2022",
+     "tag": "all six set"
+    },
+    {
+     "name": "2023",
+     "tag": "6 alive for 4"
+    },
+    {
+     "name": "2024",
+     "tag": "6 alive for 3"
+    },
+    {
+     "name": "2025",
+     "tag": "5 alive for 1"
+    },
+    {
+     "name": "2026",
+     "tag": "7 alive for 3"
+    }
+   ],
+   "facts": [
+    {
+     "k": "Bubble vs. bubble games, 2021‑25",
+     "v": "4"
+    },
+    {
+     "k": "This Sunday",
+     "v": "3"
+    }
+   ],
+   "kicker": "Before this year, no final week had more than <b>one</b> bubble‑vs‑bubble game. This one has three."
+  },
+  {
+   "type": "chips",
+   "title": "What <em>7‑7</em> has bought",
+   "chips": [
+    {
+     "name": "Jason",
+     "tag": "2021 · in"
+    },
+    {
+     "name": "Matt",
+     "tag": "2021 · in"
+    },
+    {
+     "name": "Chris",
+     "tag": "2023 · out"
+    },
+    {
+     "name": "Drew",
+     "tag": "2024 · out"
+    }
+   ],
+   "facts": [
+    {
+     "k": "7‑7 teams since 2021",
+     "v": "4"
+    },
+    {
+     "k": "Made the playoffs",
+     "v": "2"
+    }
+   ],
+   "kicker": "Drew knows the 7‑7 waiting room. He sat in it in 2024 and <b>went home</b>."
+  },
+  {
+   "type": "hook",
+   "eyebrow": "Sunday",
+   "stat": "3",
+   "statSub": "games · three seats",
+   "say": "If Jason and Adam both win, <b>Tola and Drew</b>, the league's two top scorers, are playing each other for one seat."
+  }
+ ],
+ "tag": [
+  "Jason",
+  "Tola",
+  "Adam",
+  "David",
+  "Drew",
+  "Dylan"
+ ]
+}
