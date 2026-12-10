@@ -311,3 +311,23 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   petals (Openverse / wordpress.org photos, CC0). Instagram: carousel hook "lowest score this league has ever recorded",
   Wes "saved his best Sunday of the season for the commissioner", Chris "quietest Sunday of the year… still holds first,
   by a game"; award "Get this: 105.88 and still lost"; Power Lines Drew up three to first, David up three, Matt last.
+- **wk 14 preview** — "David Needs a Favor" (Mike Hunt, ~590 words; the regular season's final week). Opening: flat
+  fact on David, two straight titles, "might not be invited to the part he keeps winning" → credit "Give the man his
+  due", nobody else has gone back to back, 4-7 two weeks ago and two wins since "both going away" → hinge "Here's the
+  catch." alone → narrowing as a stack of three needs (beat the commissioner / by enough to pass him on points / a
+  favor out of the Tola-Drew game, "two men who'd both rather he stayed home") → verdict "He gets his win. He does NOT
+  get his favor." (prediction to grade Tuesday: David beats Jason but misses). Devices: Jason "Winning in December has
+  never been Jason's problem; winning the last one has" (commissioner hit), David "cashing this league's checks while
+  the commissioner watched from the podium"; Tola–Drew "one of them is 6-7, which says everything about the schedule
+  and nothing about either man"; Dylan "missed the playoffs five years running… the hard part was never Adam", Adam
+  "escaping all fall… finds out if the door is locked" (the escape/locked-door image is used up); Hoa's bye "the
+  closest thing this league has to a vacation", never finished last; Erick "the points column's forgiveness for last
+  week"; Chris "with the trade deadline gone he has no other hobby"; Wes "A year ago Wes finished last… he skips a
+  round"; Matt–Zack "supposed to be the Beer Mile final", 2023 Matt champ / Zack 1-13, "the champion is the one with a
+  lap to run". Caps: NOT. Wes's object: the baptistry with a dead water heater (the Pruitt boy, five Christmas Eves at
+  the top step, one toe in; the white robe bought three times, "keeps outgrowing it waiting"; Brother Lyle's orange
+  extension cord and space heater; the fire marshal: "the Lord has a breaker box same as anybody"); "Book of
+  Lukewarm"; pick Dylan over Adam ("Five years at the edge."). Homepage: title "The Champ Needs a Favor", "beat him by
+  enough" preview, "nothing riding on it" Beer Mile, "Nobody in that group gets in by watching" bubble, Dambro's Daddy
+  "Bad week to mail it in." Hero: a rolled-up silver party blower, unblown, on a gray floor (Wikimedia Commons, public
+  domain, "Flärpa.JPG") — the party favor.
