@@ -331,3 +331,11 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   enough" preview, "nothing riding on it" Beer Mile, "Nobody in that group gets in by watching" bubble, Dambro's Daddy
   "Bad week to mail it in." Hero: a rolled-up silver party blower, unblown, on a gray floor (Wikimedia Commons, public
   domain, "Flärpa.JPG") — the party favor.
+- **wk 14 Monday Night Watch** (Mike Hunt, Dec 14; 866 characters signed; chat export ends Oct 23, so no chat accent).
+  Opening: the last playoff spot is Drew's, David's or Erick's, "the guy deciding it plays for Tola". Devices: the if/then
+  on Trevor Lawrence (falls short, Drew's in; gets there, season points, David over Erick "by less than one"); David needs
+  "a shootout his own defense survives", Erick needs that same Jaguars defense "to finish below zero"; Dylan–Adam
+  "Winner's in, loser's done", Warren "Call it a coin flip."; Wes and Chris "both get byes"; the commissioner "started Joe
+  Milton against David and is about to miss the playoffs". Two numbers (what Tola and Adam need). Closer: "Five seasons are
+  riding on one game, and it's in Jacksonville." Homepage: live "David did his part… his own Jaguars defense to live
+  through it"; kickoff line on Lawrence, tag Jacksonville. No labels, no CAPS.
