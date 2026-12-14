@@ -59,7 +59,8 @@
     "14": {
       "title": "The Champ Needs a Favor",
       "preview": "David has won the last two titles. Sunday he has to beat the commissioner, beat him by enough, and still hope Tola handles Drew.",
-      "live": {"text": "Neither Jason nor David had anybody play Thursday. The playoff line gets drawn entirely on Sunday, and in pen.", "until": "2026-12-13T13:00:00-05:00"},
+      "live": {"text": "Jason’s down to a kicker. David still needs Tola to hold off Drew, and he needs to stay ahead of Erick on season points. He’s up 0.14.", "until": "2026-12-13T20:20:00-05:00"},
+      "kickoff": {"text": "Drew’s last man is Jordan Love. Tola’s got the Bills defense coming after him. David has a playoff spot riding on the pass rush.", "until": "2026-12-13T20:20:00-05:00", "tag": "Lambeau"},
       "beerMile": "Matt clinched the lap a week early, so his game with Zack is the only one in the league with nothing riding on it.",
       "bubble": "Three bubble games, all head to head: Jason–David, Tola–Drew, Dylan–Adam. Nobody in that group gets in by watching.",
       "bonus": "Dambro’s Daddy pays the week’s biggest no-show, the team that misses its projection by the most. Bad week to mail it in."

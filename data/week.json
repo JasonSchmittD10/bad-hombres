@@ -1,115 +1,115 @@
 {
  "week": 14,
  "status": "live",
- "updated": "2026-12-11T00:55:11-05:00",
+ "updated": "2026-12-13T19:32:10-05:00",
  "note": "Yahoo projections scraped from the league's team pages. Same shape as /api/scoreboard. See scripts/UPDATE_WEEK.md.",
  "matchups": [
   {
    "a": {
     "m": "Jason",
     "t": "Pull-Out Game Weak",
-    "s": 0.0,
-    "p": 133.73,
-    "lp": 133.73,
-    "togo": 9
+    "s": 92.46,
+    "p": 124.7,
+    "lp": 101.83,
+    "togo": 1
    },
    "b": {
     "m": "David",
     "t": "Drain the Swamp",
-    "s": 0.0,
-    "p": 130.35,
-    "lp": 130.35,
-    "togo": 9
+    "s": 126.72,
+    "p": 133.84,
+    "lp": 138.14,
+    "togo": 1
    }
   },
   {
    "a": {
     "m": "Tola",
     "t": "Alien Awareness",
-    "s": 17.2,
-    "p": 122.81,
-    "lp": 113.54,
-    "togo": 7
+    "s": 83.7,
+    "p": 121.58,
+    "lp": 107.11,
+    "togo": 2
    },
    "b": {
     "m": "Drew",
     "t": "I Stand with Jordon",
-    "s": 9.8,
-    "p": 113.23,
-    "lp": 110.27,
-    "togo": 8
+    "s": 75.1,
+    "p": 115.78,
+    "lp": 93.2,
+    "togo": 1
    }
   },
   {
    "a": {
     "m": "Hoa",
     "t": "Critical Chase Theory",
-    "s": 6.7,
-    "p": 124.56,
-    "lp": 122.24,
-    "togo": 8
+    "s": 119.38,
+    "p": 127.66,
+    "lp": 119.38,
+    "togo": 0
    },
    "b": {
     "m": "Erick",
     "t": "King In The North",
-    "s": 0.0,
-    "p": 129.99,
-    "lp": 129.99,
-    "togo": 9
+    "s": 183.78,
+    "p": 129.59,
+    "lp": 183.78,
+    "togo": 0
    }
   },
   {
    "a": {
     "m": "Dylan",
     "t": "Carlie’s Headset",
-    "s": 0.0,
-    "p": 124.24,
-    "lp": 124.24,
-    "togo": 9
+    "s": 92.2,
+    "p": 126.43,
+    "lp": 124.8,
+    "togo": 2
    },
    "b": {
     "m": "Adam",
     "t": "Suck My Diggs",
-    "s": 16.0,
-    "p": 127.0,
-    "lp": 130.69,
-    "togo": 8
+    "s": 97.34,
+    "p": 131.74,
+    "lp": 140.27,
+    "togo": 3
    }
   },
   {
    "a": {
     "m": "Chris",
     "t": "Maye the Force Be With You",
-    "s": 0.0,
-    "p": 113.19,
-    "lp": 113.19,
-    "togo": 9
+    "s": 75.38,
+    "p": 115.18,
+    "lp": 100.53,
+    "togo": 2
    },
    "b": {
     "m": "Wes",
     "t": "MikeLee4 Prez",
-    "s": 15.3,
-    "p": 113.97,
-    "lp": 109.73,
-    "togo": 8
+    "s": 100.38,
+    "p": 115.38,
+    "lp": 117.32,
+    "togo": 1
    }
   },
   {
    "a": {
     "m": "Matt",
     "t": "San Diego Chillin’",
-    "s": 0.0,
-    "p": 83.58,
-    "lp": 83.58,
-    "togo": 8
+    "s": 88.46,
+    "p": 85.7,
+    "lp": 113.46,
+    "togo": 3
    },
    "b": {
     "m": "Zack",
     "t": "Sewer Pigeons",
-    "s": 0.0,
-    "p": 117.9,
-    "lp": 117.9,
-    "togo": 9
+    "s": 113.24,
+    "p": 108.84,
+    "lp": 113.24,
+    "togo": 0
    }
   }
  ],
@@ -119,36 +119,36 @@
   "cr": "Biggest no-show (largest projected-vs-actual miss)",
   "actual": [
    {
-    "who": "Jason",
-    "sub": "proj 133.7",
-    "val": 133.73
+    "who": "Drew",
+    "sub": "proj 115.8",
+    "val": 40.68
    },
    {
-    "who": "David",
-    "sub": "proj 130.3",
-    "val": 130.35
+    "who": "Chris",
+    "sub": "proj 115.2",
+    "val": 39.8
    },
    {
-    "who": "Erick",
-    "sub": "proj 130.0",
-    "val": 129.99
+    "who": "Tola",
+    "sub": "proj 121.6",
+    "val": 37.88
    }
   ],
   "projected": [
    {
-    "who": "Jason",
-    "sub": "proj 133.7",
-    "val": 133.73
+    "who": "Drew",
+    "sub": "proj 115.8",
+    "val": 40.68
    },
    {
-    "who": "David",
-    "sub": "proj 130.3",
-    "val": 130.35
+    "who": "Chris",
+    "sub": "proj 115.2",
+    "val": 39.8
    },
    {
-    "who": "Erick",
-    "sub": "proj 130.0",
-    "val": 129.99
+    "who": "Tola",
+    "sub": "proj 121.6",
+    "val": 37.88
    }
   ]
  },
@@ -156,10 +156,10 @@
  "nextKickoff": "2026-12-10T20:15:00-05:00",
  "nextKickoffLabel": "Thursday, Dec 10 · 8:15 PM ET",
  "nextGame": {
-  "away": "KC",
-  "home": "CIN",
-  "kickoff": "2026-12-13T13:00:00-05:00",
-  "label": "Sunday, Dec 13 at 1:00 PM ET",
-  "network": "FOX"
+  "away": "BUF",
+  "home": "GB",
+  "kickoff": "2026-12-13T20:20:00-05:00",
+  "label": "Sunday, Dec 13 at 8:20 PM ET",
+  "network": "NBC"
  }
 }
