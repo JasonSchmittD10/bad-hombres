@@ -3,7 +3,7 @@
   "wes": {
     "bit": "Pastor Wes's Lock of the Week",
     "record": {
-      "w": 5,
+      "w": 6,
       "l": 6
     },
     "locks": [
@@ -71,7 +71,7 @@
       {
         "week": 14,
         "pick": "Dylan over Adam",
-        "result": null,
+        "result": "W",
         "quote": "The fire marshal said the Lord has a breaker box same as anybody."
       }
     ]
@@ -155,6 +155,12 @@
         "week": 13,
         "index": -2,
         "paRank": 9,
+        "standingsRank": 11
+      },
+      {
+        "week": 14,
+        "index": -1,
+        "paRank": 10,
         "standingsRank": 11
       }
     ]

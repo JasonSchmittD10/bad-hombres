@@ -339,3 +339,18 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   Milton against David and is about to miss the playoffs". Two numbers (what Tola and Adam need). Closer: "Five seasons are
   riding on one game, and it's in Jacksonville." Homepage: live "David did his part… his own Jaguars defense to live
   through it"; kickoff line on Lawrence, tag Jacksonville. No labels, no CAPS.
+- **wk 14 recap** — "Erick Had the Biggest One and Went Home Alone" (Mike Hunt, 618 words; the last regular-season recap; chat
+  export ends Oct 23, no chat accent). Opening: flat contrast, best score's season is over, worst score has a playoff game →
+  credit: nobody bigger since September, in a game he had to have → concession "If you want to call that a robbery, I
+  understand." → "However." → ties go to total points, "September counts the same as December", Dylan's 200 on David in Week 2
+  decided the last spot, Erick's loss to Zack decided his → verdict "nobody got ROBBED… he needed it a week EARLIER." (robbery
+  imagery used up). Caps: ROBBED, EARLIER. No prediction. Awards: Erick's three scorers all from Chris in one October trade,
+  "Chris gets the week off. Erick gets this."; Tola's PLAYOFFS call graded, "I won't be taking questions about how" (settled,
+  don't lap); "A projection is a rumor with a decimal point"; Chris third for the award with his last name on it. Around: Matt
+  "tripled his score… and lost anyway"; Zack's streak "a lovely thing to do in October"; David's win-not-favor call graded flat;
+  the commissioner's one waiver dollar on Joe Milton; Chris five trades, Wes none, both 9-5; Adam third-best score lost to the
+  second-best; Dylan "I'm happy for him" (sincere beat); pastor "an honest 6-6"; Drew needed little "because he was playing
+  Tola". Beer Mile: the commissioner from second to this list in two weeks, Matt's time, "I'd spend a few jogging". Closer:
+  Drew–Tola again, "Lose it again and he's done." Hero: two zucchini on a cutting board, one enormous, a phone beside them for
+  scale (Wikimedia Commons, CC0, "Mutant Giant Zucchini"). Instagram: carousel Tola "backed into the playoffs so slowly you
+  could hear the beeping"; award "it paid him"; Power Lines Erick and David climbing out of the playoffs, byes in eighth and ninth.
