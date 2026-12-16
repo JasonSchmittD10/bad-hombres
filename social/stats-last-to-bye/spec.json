@@ -1,0 +1,73 @@
+{
+ "slug": "last-to-bye",
+ "label": "Hard Numbers",
+ "slides": [
+  {
+   "type": "hook",
+   "eyebrow": "Hard Numbers",
+   "stat": "12th",
+   "statSub": "where Wes ended the 2025 regular season",
+   "say": "4‑10. Dead last. A year later he's <b>9‑5</b>, the 2 seed, and has the first round of the playoffs off.<br>It gets stranger."
+  },
+  {
+   "type": "chips",
+   "title": "The year after <em>last place</em>",
+   "chips": [
+    {"name": "Tola", "tag": "2022 · 2 seed"},
+    {"name": "Dylan", "tag": "2023 · 10th"},
+    {"name": "Zack", "tag": "2024 · 11th"},
+    {"name": "Dylan", "tag": "2025 · 9th"},
+    {"name": "Wes", "tag": "2026 · 2 seed"}
+   ],
+   "facts": [
+    {"k": "Made the playoffs", "v": "2"},
+    {"k": "Got the bye", "v": "2"},
+    {"k": "Titles so far", "v": "0"}
+   ],
+   "kicker": "Last place either fixes you or it doesn't. <b>Tola</b> got the same bye, lost both playoff games and finished 4th."
+  },
+  {
+   "type": "hook",
+   "eyebrow": "The strange part",
+   "stat": "9th",
+   "statSub": "Wes's rank in points",
+   "say": "Every other playoff team outscored him. So did <b>David, Erick and Jason</b>, and all three are out."
+  },
+  {
+   "type": "chips",
+   "title": "Where bye teams <em>rank in points</em>",
+   "chips": [
+    {"name": "Zack", "tag": "2021 · 1st"},
+    {"name": "Drew", "tag": "2021 · 3rd"},
+    {"name": "Jason", "tag": "2022 · 3rd"},
+    {"name": "Tola", "tag": "2022 · 1st"},
+    {"name": "Wes", "tag": "2023 · 2nd"},
+    {"name": "David", "tag": "2023 · 4th"},
+    {"name": "Jason", "tag": "2024 · 2nd"},
+    {"name": "Chris", "tag": "2024 · 4th"},
+    {"name": "David", "tag": "2025 · 2nd"},
+    {"name": "Tola", "tag": "2025 · 3rd"},
+    {"name": "Chris", "tag": "2026 · 4th"},
+    {"name": "Wes", "tag": "2026 · 9th"}
+   ],
+   "kicker": "Since 2021, nobody outside the top four in points had ever earned a bye. <b>Wes did it from 9th.</b>"
+  },
+  {
+   "type": "cards",
+   "title": "It came down to <em>1.04 points</em>",
+   "cards": [
+    {"who": "Wes", "name": "Wes", "tag": "Week 11 · 133.70", "tone": "good", "ln": "Beat Dylan by <b>1.04</b>. Flip that one game and he's the 4 seed, opening against Drew, the league's top scorer."},
+    {"who": "Dylan", "name": "Dylan", "tag": "Week 11 · 132.66", "tone": "bad", "ln": "Flip it and <b>he's the 2 seed with the bye</b>. Instead he's the 6 seed and plays Hoa this week."}
+   ],
+   "kicker": "One extra field goal in November and Dylan has the weekend off."
+  },
+  {
+   "type": "hook",
+   "eyebrow": "Before he gets comfortable",
+   "stat": "3‑7",
+   "statSub": "bye teams in the semifinals since 2021",
+   "say": "One of the seven was Wes, the 1 seed in 2023.<br>The good news: <b>Chris</b> was 10th in points in 2022, and he won the whole thing."
+  }
+ ],
+ "tag": ["Wes"]
+}
