@@ -159,6 +159,23 @@ button{font:inherit;color:inherit}
 .recap-d{font-size:13px;color:var(--muted)}
 .gotw.recap:hover .g-title{color:var(--gold)}
 .gotw.recap.no-art .recap-t{padding:40px 32px}
+/* the playoffs: the bracket */
+.gotw.po{gap:22px}
+.po-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800}
+.po-h span{color:var(--muted)}
+.po-r.now .po-h b{color:var(--gold)}
+.po-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.po-c{background:var(--panel-2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-width:0}
+.po-c.gold{border-color:var(--gold)}
+.po-c small{display:block;font-size:11px;font-weight:700;color:var(--muted);margin-bottom:4px}
+.po-tm{display:flex;align-items:center;gap:10px;height:44px;color:#fff}
+.po-tm i{font-style:normal;font-size:12px;color:var(--muted);width:12px;text-align:center;flex:none}
+.po-tm .av{width:32px;height:32px;border-radius:50%;flex:none}
+.po-tm b{flex:1;min-width:0;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.po-tm em{font-style:normal;font-weight:800;font-variant-numeric:tabular-nums;font-size:15px}
+.po-tm em.proj{font-weight:400;color:var(--muted)}
+.po-tm.out{opacity:.5}
+.po-tm.tbd b{font-weight:400;font-size:14px;color:var(--muted)}
 /* the side column */
 .side-card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;color:#fff}
 .sc-t{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
@@ -496,6 +513,7 @@ a.feature:hover .feat-cta{background:var(--gold)}
  .callit-t h3{font-size:22px}
  .pill.big{font-size:15px}
  .recap-art{height:200px}
+ .po-g{grid-template-columns:1fr}
  .recap-t{padding:18px}
  .hero-side{display:flex;flex-direction:column;gap:12px}
  .side-card{padding:16px}

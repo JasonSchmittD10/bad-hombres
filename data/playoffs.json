@@ -1,0 +1,68 @@
+{
+ "season": 2026,
+ "updated": "2026-12-17T11:21:05-05:00",
+ "seeds": {
+  "Chris": 1,
+  "Wes": 2,
+  "Hoa": 3,
+  "Drew": 4,
+  "Tola": 5,
+  "Dylan": 6
+ },
+ "rounds": [
+  {
+   "week": 15,
+   "name": "First Round",
+   "status": "preseason",
+   "games": [
+    {
+     "label": "QF",
+     "a": {
+      "m": "Hoa",
+      "t": "Critical Chase Theory",
+      "seed": 3,
+      "s": 0.0,
+      "p": 129.94
+     },
+     "b": {
+      "m": "Dylan",
+      "t": "Carlie’s Headset",
+      "seed": 6,
+      "s": 0.0,
+      "p": 141.73
+     }
+    },
+    {
+     "label": "QF",
+     "a": {
+      "m": "Drew",
+      "t": "I Stand with Jordon",
+      "seed": 4,
+      "s": 0.0,
+      "p": 131.55
+     },
+     "b": {
+      "m": "Tola",
+      "t": "Alien Awareness",
+      "seed": 5,
+      "s": 0.0,
+      "p": 124.24
+     }
+    }
+   ]
+  },
+  {
+   "week": 16,
+   "name": "Semifinals",
+   "status": "waiting",
+   "games": []
+  },
+  {
+   "week": 17,
+   "name": "Championship",
+   "status": "waiting",
+   "games": []
+  }
+ ],
+ "champion": null
+}

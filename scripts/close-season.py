@@ -188,6 +188,13 @@ def apply(year):
     # the record book: final places, the champion, and the season is no longer "current"
     rec.setdefault("place", {})[y] = d["places"]
     rec.setdefault("champ", {})[y] = d["places"][0]
+    # the bracket the playoff routine kept all December (scripts/playoffs.py)
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import playoffs
+    po = json.loads(playoffs.FILE.read_text()) if playoffs.FILE.exists() else {}
+    if str(po.get("season")) == y and po.get("champion"):
+        rec.setdefault("playoffs", {})[y] = playoffs.record_games(po)
+        rec.setdefault("bracket", {})[y] = playoffs.bracket_text(po)
     if str(rec.get("current")) == y: rec.pop("current")
     save("data/record.json", rec, compact=True)
     r = subprocess.run([str(ROOT / "scripts" / "build-history.py"), "build"], capture_output=True, text=True)

@@ -16,6 +16,8 @@
                              written by scripts/publish-story.py)
      data/home.json          the week's one-liners (scripts/home.py); a missing or expired
                              line just hides
+     data/playoffs.json      the bracket, weeks 15-17 (scripts/playoffs.py); the hero shows it
+                             from the end of Week 14 until the next season's Week 1
      BH_BONUSES, BH_AWARD_WINNERS, BH_SEASON_AWARDS — inline in index.html
 
    The hero follows the week: picks open (status "preseason") -> live -> final. */
@@ -27,7 +29,7 @@
   var FILES = {
     week: '/data/week.json', voices: '/data/voices.json', season: '/data/season.json',
     odds: '/data/numbers/odds.json', record: '/data/record.json', history: '/data/history.json',
-    stories: '/data/stories.json', home: '/data/home.json'
+    stories: '/data/stories.json', home: '/data/home.json', playoffs: '/data/playoffs.json'
   };
   var D = {}, S = { mode: null, chosen: false, charts: false, bonusMode: null, bbView: 'weekly', focus: null, plOpen: false };
   var BONUSES = window.BH_BONUSES || [], WINNERS = window.BH_AWARD_WINNERS || {}, RACES = window.BH_SEASON_AWARDS || [];
@@ -341,8 +343,60 @@
       esc(ng.a + ' vs ' + ng.b) + '</b><small>Picks are open</small></span><i>→</i></a>';
     return [main, out];
   }
+  /* ---- the playoffs: the bracket, once the regular season is final */
+  function playoffs() {
+    var p = D.playoffs, w = D.week;
+    if (!p || !p.rounds || !w || w.week !== 14 || w.status !== 'final') return null;
+    var cur = D.record && D.record.current;
+    return !cur || String(cur) === String(p.season) ? p : null;
+  }
+  var PO_LABEL = { QF: 'First Round', SF: 'Semifinal', '3rd': 'Third Place', Final: 'The Championship' };
+  function poOpen(p) { return p.rounds.filter(function (r) { return r.games.length && r.status !== 'final'; })[0] || null; }
+  // a round's games, with Yahoo's live scores over the file's while it's being played
+  function poCards(p, r) {
+    var bySeed = {}; Object.keys(p.seeds).forEach(function (m) { bySeed[p.seeds[m]] = m; });
+    if (!r.games.length) {
+      return r.week === 16
+        ? [{ label: 'SF', a: { m: bySeed[1], seed: 1 }, b: 'Lowest seed left' }, { label: 'SF', a: { m: bySeed[2], seed: 2 }, b: 'Highest seed left' }]
+        : [{ label: 'Final', a: 'Semifinal winner', b: 'Semifinal winner' }, { label: '3rd', a: 'Semifinal loser', b: 'Semifinal loser' }];
+    }
+    return r.games.filter(function (g) { return g.label !== '5th'; }).map(function (g) {
+      var mu = D.live && D.live.week === r.week && r.status !== 'final' ? findMu(g.a.m, g.b.m) : null;
+      var up = function (t, l) { return l ? { m: t.m, seed: t.seed, s: l.s, p: l.p } : t; };
+      return { label: g.label, a: up(g.a, mu && mu.a), b: up(g.b, mu && mu.b), winner: g.winner };
+    });
+  }
+  function heroPlayoffs(p) {
+    var open = poOpen(p), n = open ? open.week : 17, live = open && (open.status === 'live' || (D.live && D.live.week === n && D.live.status === 'live'));
+    var side = function (t, g, on) {
+      if (typeof t === 'string') return '<span class="po-tm tbd"><i>–</i><b>' + esc(t) + '</b></span>';
+      var scored = typeof t.s === 'number' && on, cls = g.winner ? (g.winner === t.m ? ' in' : ' out') : '';
+      return '<a class="po-tm' + cls + '" href="' + profile(t.m) + '"><i>' + t.seed + '</i>' + av(t.m) + '<b>' + esc(t.m) + '</b>' +
+        (scored ? '<em>' + n2(t.s) + '</em>' : t.p ? '<em class="proj">' + n2(t.p) + '</em>' : '') + '</a>';
+    };
+    var rounds = p.rounds.map(function (r) {
+      var now = r === open, on = r.status === 'final' || (now && live);
+      var st = r.status === 'final' ? 'Final' : now ? (live ? 'Live' : 'Projected') : '';
+      return '<section class="po-r' + (now ? ' now' : '') + '"><div class="po-h"><b>' + esc(r.name) + '</b><span>Week ' + r.week + (st ? ' · ' + st : '') + '</span></div><div class="po-g">' +
+        poCards(p, r).map(function (g) {
+          return '<div class="po-c' + (g.label === 'Final' ? ' gold' : '') + '"><small>' + PO_LABEL[g.label] + '</small>' + side(g.a, g, on) + side(g.b, g, on) + '</div>';
+        }).join('') + '</div></section>';
+    }).join('');
+    var main = '<article class="gotw panel po"><div class="g-top"><span class="g-k"><i class="dot ' + (live ? 'red pulse-dot' : 'gold') + '"></i><b class="' + (live ? 'red">Live' : 'gold">' + (p.champion ? 'Final' : 'Playoffs')) + '</b>' +
+      (open ? '<span>Week ' + n + '</span>' : '') + '</span></div><h1 class="g-title">' + (p.champion ? esc(p.champion) + ' wins it all' : 'The Bracket') + '</h1>' + rounds + '</article>';
+    // beside it: the newest playoff story, Wes's lock, the next kickoff
+    var story = stories().filter(function (s) { return s.week >= 15 && (s.type === 'recap' || s.type === 'preview'); })[0] || storyFor('recap', 14);
+    var read = story ? '<a class="side-card prev" href="/story/' + esc(story.slug) + '/">' + storyArt(story, 'mini') + '<span class="prev-t"><span class="k red">' + esc(story.kicker) + '</span><b>' +
+      esc(story.title) + '</b><span class="go">Read the ' + story.type + ' <i>→</i></span></span></a>' : '';
+    return [main, read + wesCard(n, !open) + kickCard()];
+  }
   function renderHero() {
-    var st = state(), f = featured(), h = $('hero'), parts;
+    var st = state(), f = featured(), h = $('hero'), parts, po = playoffs();
+    if (po) {
+      parts = heroPlayoffs(po);
+      h.className = 'hero is-playoffs'; $('heroMain').innerHTML = parts[0]; $('heroSide').innerHTML = parts[1]; tick();
+      return;
+    }
     if (st === 'final') parts = heroFinal();
     else if (!f) return;
     else parts = st === 'live' ? heroLive(f) : heroPreview(f);
@@ -450,7 +504,7 @@
     $('sbWeek').textContent = N();
     var s = $('sbStatus');
     s.innerHTML = st === 'live' ? '<i class="dot red"></i>Live' + (w.updated ? ' · updated ' + esc(clockT(w.updated)) + ' ET' : '') :
-      st === 'final' ? 'Final' : 'Projections · picks lock at kickoff';
+      st === 'final' ? 'Final' : playoffs() ? 'Projections · bracket and consolation games' : 'Projections · picks lock at kickoff';
     syncSeg('sbSeg', sbMode());
     if (!ms.length) { $('sbGrid').innerHTML = '<p class="empty">No matchups posted yet.</p>'; return; }
     var g = f && f.g ? f.mu : null, first = [], rest = [];
@@ -490,6 +544,8 @@
       '<span class="o-nm"><b>' + esc(m) + '</b><small>' + esc(sub) + '</small></span>' + track(p, color) + '<span class="o-p">' + pct(p) + '</span></a>';
   }
   function renderStakes() {
+    // the races are over once the bracket is up: no Beer Mile odds, bubble or weekly bonus
+    $('stakes').hidden = !!playoffs(); if (playoffs()) return;
     var n = N(), st = state(), o = ordered(), out = '', live = st !== 'final';
     var foot = function (k) { var t = live ? line(n, k) : ''; return t ? '<p class="stk-f">' + esc(t) + '</p>' : ''; };
     // Beer Mile Watch: the four likeliest to finish last

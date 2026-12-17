@@ -151,6 +151,8 @@ def next_cmd(args):
 
 def check_cmd(args):
     d = fetch()
+    if (d.get("week") or 0) > 14:      # fewer games by design; the regular-season routines stop on this line
+        print("ok — Yahoo API answering: week %s, %s — the playoffs (scripts/playoffs.py)" % (d["week"], d["status"])); return
     valid_matchups(d.get("matchups") or [], "week %s" % d.get("week"))
     print("ok — Yahoo API answering: week %s, %s, 6 matchups" % (d["week"], d["status"]))
 
