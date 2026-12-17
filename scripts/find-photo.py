@@ -34,7 +34,8 @@ def openverse(q, n):
     url = "https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(
         {"q": q, "license": "cc0,pdm", "page_size": n})
     d = json.loads(fetch(url, 20))
-    return [("openverse", r["license"].upper(), r.get("width") or 0, r["title"],
+    return [("openverse", r["license"].upper(), r.get("width") or 0,
+             r.get("title") or "(untitled)",
              r["url"], r.get("foreign_landing_url") or "") for r in d["results"]]
 
 def public_domain(lic):
