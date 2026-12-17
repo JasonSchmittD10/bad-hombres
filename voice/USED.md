@@ -354,3 +354,22 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   Drew–Tola again, "Lose it again and he's done." Hero: two zucchini on a cutting board, one enormous, a phone beside them for
   scale (Wikimedia Commons, CC0, "Mutant Giant Zucchini"). Instagram: carousel Tola "backed into the playoffs so slowly you
   could hear the beeping"; award "it paid him"; Power Lines Erick and David climbing out of the playoffs, byes in eighth and ninth.
+- **wk 15 preview** — "Dylan Spent Five Years Saving Himself for This" (Mike Hunt, 468 words; the first round of the
+  playoffs; chat export ends Oct 23, no chat accent). Opening: a pattern about Hoa, "keeps getting the new guy", every
+  other December he opens the playoffs against somebody the record book has never seen there → "Look it up." → Chris
+  four years ago and Adam two years ago as a matched pair → "the man should have a pamphlet", Dylan "gets the last copy,
+  because there's nobody new left" → "keep New Year's open" → "as usual it won't be the commissioner" (commissioner hit)
+  → "Enjoy it, Dylan. Act like you've been here before." (sincere beat and close). No hinge line, caps, radio station or
+  question volley. Devices: "it pains me to agree with Yahoo" (prediction to grade: Dylan over Hoa, and the winner
+  reaches the final); Burrow to Higgins, "they'll both cheer and only Dylan should"; Drew beat Tola and "all it got him
+  was Tola again, in the one round Drew's never won"; Tola dropped Herbert the same morning, Bo Nix has "already been
+  with David, Dylan and the commissioner", "his second time with Tola"; Wes "is resting his starters". Used up: the new
+  guy, the pamphlet, saving himself, been with. Editor's note: the record book's brackets start in 2021, so never write
+  "first playoffs ever" flat, only "the record book has never seen". "Wes finished last a year ago" has run three times
+  in two weeks; it rests. Wes's object: the cordless leaf blower at the deacons' Dirty Santa (twenty-dollar limit;
+  Brother Carl clears the napkins and Sister Joyce's coconut cake; Deacon Phil with number eleven; "show me where that's
+  written"); "Book of Exchanges"; pick Tola over Drew ("The man who loses his gift goes again"). Hero: bride and groom
+  cake-topper figurines sitting apart on a raspberry cake (Wikimedia Commons, CC0, "Food-couple-sweet-married
+  (24242390121).jpg", cropped high so the desktop banner keeps their heads). Instagram: hook "Dylan missed the playoffs
+  five years in a row"; "Yahoo likes Dylan anyway. Okay."; Drew and Tola "need the same team to have a big night" (the
+  49ers); Chris and Wes "Best seat there is".

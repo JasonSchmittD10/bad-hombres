@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-17T11:21:05-05:00",
+ "updated": "2026-12-17T12:04:43-05:00",
  "seeds": {
   "Chris": 1,
   "Wes": 2,
@@ -22,14 +22,14 @@
       "t": "Critical Chase Theory",
       "seed": 3,
       "s": 0.0,
-      "p": 129.94
+      "p": 129.92
      },
      "b": {
       "m": "Dylan",
       "t": "Carlie’s Headset",
       "seed": 6,
       "s": 0.0,
-      "p": 141.73
+      "p": 141.68
      }
     },
     {
@@ -39,14 +39,14 @@
       "t": "I Stand with Jordon",
       "seed": 4,
       "s": 0.0,
-      "p": 131.55
+      "p": 131.58
      },
      "b": {
       "m": "Tola",
       "t": "Alien Awareness",
       "seed": 5,
       "s": 0.0,
-      "p": 124.24
+      "p": 124.3
      }
     }
    ]
