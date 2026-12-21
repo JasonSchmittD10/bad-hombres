@@ -373,3 +373,10 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   (24242390121).jpg", cropped high so the desktop banner keeps their heads). Instagram: hook "Dylan missed the playoffs
   five years in a row"; "Yahoo likes Dylan anyway. Okay."; Drew and Tola "need the same team to have a big night" (the
   49ers); Chris and Wes "Best seat there is".
+- **wk 15 Monday Night Watch** (Mike Hunt, Dec 21; 742 characters signed; the first playoff Watch; chat export ends Oct 23,
+  so no chat accent). Opening: "Nobody in the bracket finished Sunday." → Hoa and Drew "both ahead and both done",
+  everything "belongs to Patriots at Chiefs tonight". Devices: "Dylan's half is the live one." (about 11, Walker and Kelce,
+  "an ordinary night for two Chiefs"); "Hoa can only watch."; "Tola needs more." (about 24, Stevenson "on the other
+  sideline", "Not impossible." fragment, "a Patriots running back in Kansas City in December"); winners "get Chris and Wes
+  next week, one game from the championship". Closer: the leaders want "a punting contest", the chasers "a track meet",
+  "two of these guys are going to hate it." No labels, no CAPS, no commissioner.
