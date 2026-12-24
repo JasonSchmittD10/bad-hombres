@@ -4,7 +4,7 @@
     "bit": "Pastor Wes's Lock of the Week",
     "record": {
       "w": 6,
-      "l": 6
+      "l": 7
     },
     "locks": [
       {
@@ -77,8 +77,14 @@
       {
         "week": 15,
         "pick": "Tola over Drew",
-        "result": null,
+        "result": "L",
         "quote": "The man who loses his gift goes again, and he does not have to wait for next Christmas."
+      },
+      {
+        "week": 16,
+        "pick": "Wes over Drew",
+        "result": null,
+        "quote": "Everybody blew out their candle, and everybody's candle came back on."
       }
     ]
   },

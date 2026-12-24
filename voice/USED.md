@@ -380,3 +380,16 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   sideline", "Not impossible." fragment, "a Patriots running back in Kansas City in December"); winners "get Chris and Wes
   next week, one game from the championship". Closer: the leaders want "a punting contest", the chasers "a track meet",
   "two of these guys are going to hate it." No labels, no CAPS, no commissioner.
+- **wk 16 preview** — "Dylan and Drew Are Coming Down the Chimney" (Mike Hunt, 480 words; the semifinals, Christmas Eve; no
+  Week 15 recap ran, so the intro carries the first-round results; chat export ends Oct 23, no chat accent). Opening: flat
+  two-liner, Chris and Wes got last week off, "For Christmas they get Dylan and Drew." Devices: the bye teams "by the fire";
+  "Merry Christmas to all twelve of you. Eight of you can enjoy it."; Dylan "in the bathroom with Josh Allen"; Allen "keep
+  it" against Cook "give it up" at the one; the Bengals starter and his backup, one each; "I was on Dylan last week, and I'm
+  not getting off now" (prediction to grade: Dylan over Chris); Barkley on injured reserve and still in Wes's lineup at
+  lunch; Purdy and the Chiefs defense "trying to ruin each other"; the commissioner beat Wes in 2023, "then went and lost
+  the final" (commissioner hit). No hinge line, caps or radio station. Used up: Christmas, the fire, the chimney. Wes's
+  object: the trick birthday candles at the candlelight service (Sister Bernice's catalog, the grandson's deal, two hundred
+  and forty for fourteen dollars; Brother Wendell's hat; a roasting pan of sand in the parking lot); "Book of Wicks"; pick
+  Wes over Drew, himself ("Drew has put me out six times."). Hero: a man climbing the rungs of a towering brick chimney
+  (Openverse/Flickr, public domain, "Chimney sweeps", cropped wide). Instagram: hook "Their reward is Dylan and Drew, on
+  Christmas"; Allen and Cook "Same huddle"; "very quiet at dinner"; Wes "likes his chances anyway".

@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-21T10:41:01-05:00",
+ "updated": "2026-12-24T12:16:15-05:00",
  "seeds": {
   "Chris": 1,
   "Wes": 2,
@@ -13,7 +13,7 @@
   {
    "week": 15,
    "name": "First Round",
-   "status": "live",
+   "status": "final",
    "games": [
     {
      "label": "QF",
@@ -22,15 +22,16 @@
       "t": "Critical Chase Theory",
       "seed": 3,
       "s": 136.58,
-      "p": 133.09
+      "p": 133.07
      },
      "b": {
       "m": "Dylan",
       "t": "Carlie’s Headset",
       "seed": 6,
-      "s": 125.44,
-      "p": 143.9
-     }
+      "s": 161.44,
+      "p": 143.09
+     },
+     "winner": "Dylan"
     },
     {
      "label": "QF",
@@ -39,23 +40,76 @@
       "t": "I Stand with Jordon",
       "seed": 4,
       "s": 141.5,
-      "p": 131.46
+      "p": 131.38
      },
      "b": {
       "m": "Tola",
       "t": "Alien Awareness",
       "seed": 5,
-      "s": 117.64,
-      "p": 127.87
-     }
+      "s": 134.04,
+      "p": 127.89
+     },
+     "winner": "Drew"
     }
    ]
   },
   {
    "week": 16,
    "name": "Semifinals",
-   "status": "waiting",
-   "games": []
+   "status": "preseason",
+   "games": [
+    {
+     "label": "SF",
+     "a": {
+      "m": "Chris",
+      "t": "Maye the Force Be With You",
+      "seed": 1,
+      "s": 0.0,
+      "p": 128.84
+     },
+     "b": {
+      "m": "Dylan",
+      "t": "Carlie’s Headset",
+      "seed": 6,
+      "s": 0.0,
+      "p": 135.43
+     }
+    },
+    {
+     "label": "SF",
+     "a": {
+      "m": "Wes",
+      "t": "MikeLee4 Prez",
+      "seed": 2,
+      "s": 0.0,
+      "p": 111.97
+     },
+     "b": {
+      "m": "Drew",
+      "t": "I Stand with Jordon",
+      "seed": 4,
+      "s": 0.0,
+      "p": 131.28
+     }
+    },
+    {
+     "label": "5th",
+     "a": {
+      "m": "Hoa",
+      "t": "Critical Chase Theory",
+      "seed": 3,
+      "s": 0.0,
+      "p": 128.3
+     },
+     "b": {
+      "m": "Tola",
+      "t": "Alien Awareness",
+      "seed": 5,
+      "s": 0.0,
+      "p": 118.71
+     }
+    }
+   ]
   },
   {
    "week": 17,
