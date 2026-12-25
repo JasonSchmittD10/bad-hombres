@@ -156,10 +156,10 @@
  "nextKickoff": "2026-12-17T20:15:00-05:00",
  "nextKickoffLabel": "Thursday, Dec 17 · 8:15 PM ET",
  "nextGame": {
-  "away": "HOU",
-  "home": "PHI",
-  "kickoff": "2026-12-24T20:15:00-05:00",
-  "label": "Thursday, Dec 24 at 8:15 PM ET",
-  "network": "Prime Video"
+  "away": "GB",
+  "home": "CHI",
+  "kickoff": "2026-12-25T13:00:00-05:00",
+  "label": "Friday, Dec 25 at 1:00 PM ET",
+  "network": "Netflix"
  }
 }

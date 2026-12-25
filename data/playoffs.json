@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-24T12:16:15-05:00",
+ "updated": "2026-12-25T03:15:47-05:00",
  "seeds": {
   "Chris": 1,
   "Wes": 2,
@@ -56,7 +56,7 @@
   {
    "week": 16,
    "name": "Semifinals",
-   "status": "preseason",
+   "status": "live",
    "games": [
     {
      "label": "SF",
@@ -64,15 +64,15 @@
       "m": "Chris",
       "t": "Maye the Force Be With You",
       "seed": 1,
-      "s": 0.0,
-      "p": 128.84
+      "s": 16.0,
+      "p": 131.0
      },
      "b": {
       "m": "Dylan",
       "t": "Carlie’s Headset",
       "seed": 6,
       "s": 0.0,
-      "p": 135.43
+      "p": 135.63
      }
     },
     {
@@ -82,14 +82,14 @@
       "t": "MikeLee4 Prez",
       "seed": 2,
       "s": 0.0,
-      "p": 111.97
+      "p": 126.63
      },
      "b": {
       "m": "Drew",
       "t": "I Stand with Jordon",
       "seed": 4,
       "s": 0.0,
-      "p": 131.28
+      "p": 134.72
      }
     },
     {
@@ -98,15 +98,15 @@
       "m": "Hoa",
       "t": "Critical Chase Theory",
       "seed": 3,
-      "s": 0.0,
-      "p": 128.3
+      "s": 4.3,
+      "p": 128.95
      },
      "b": {
       "m": "Tola",
       "t": "Alien Awareness",
       "seed": 5,
-      "s": 0.0,
-      "p": 118.71
+      "s": 7.4,
+      "p": 118.78
      }
     }
    ]
