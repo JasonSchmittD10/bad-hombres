@@ -393,3 +393,11 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   Wes over Drew, himself ("Drew has put me out six times."). Hero: a man climbing the rungs of a towering brick chimney
   (Openverse/Flickr, public domain, "Chimney sweeps", cropped wide). Instagram: hook "Their reward is Dylan and Drew, on
   Christmas"; Allen and Cook "Same huddle"; "very quiet at dinner"; Wes "likes his chances anyway".
+- **wk 16 Monday Night Watch** (Mike Hunt, Dec 28; 825 characters signed; chat export ends Oct 23, so no chat accent).
+  Opening: "Dylan is playing for the championship." → knocked out Chris "a week after he knocked out Hoa", and tonight he
+  "gets to sit on the couch and find out who's next". Devices: "It's probably Wes."; Jake Bates "the only man left who can
+  hurt him"; Drew needs "a little more than 26" and Bates got him "about 12" last week, enough to get past Tola (the two
+  numbers); Drew "rooting for a very strange game", the Lions "fall apart every time they can see the end zone", Wes "would
+  like them to just score"; Wes and Dylan have never played for the trophy "as far back as the record book goes" (also in
+  the wk 16 preview; it rests unless they meet). Closer: "If Drew gets there, he owes a kicker dinner." No labels, no CAPS,
+  no commissioner.
