@@ -1,0 +1,56 @@
+{
+ "slug": "one-swap-away",
+ "label": "Hard Numbers",
+ "slides": [
+  {
+   "type": "hook",
+   "eyebrow": "Hard Numbers",
+   "stat": "7.46",
+   "statSub": "what Tola's season ended by",
+   "say": "He lost to Drew with a <b>zero</b> in his lineup.<br>The fix was on his bench. So was a second one."
+  },
+  {
+   "type": "cards",
+   "title": "Either one <em>wins it</em>",
+   "cards": [
+    {"who": "Tola", "name": "Swap No. 1", "tag": "wins by 0.74", "tone": "good", "ln": "Drake London saw one target and scored <b>0.0</b>. Ryan Flournoy had <b>8.2</b> on the bench."},
+    {"who": "Tola", "name": "Swap No. 2", "tag": "wins by 0.24", "tone": "good", "ln": "Dalton Kincaid scored <b>1.6</b> at flex. Aaron Jones had <b>9.3</b> on the bench."}
+   ],
+   "kicker": "He needed one of them. He got neither, and <b>Drew</b> moved on to the semifinals."
+  },
+  {
+   "type": "hook",
+   "eyebrow": "Meanwhile, Hoa",
+   "stat": "0.86",
+   "statSub": "what a perfect lineup loses by",
+   "say": "Dylan scored <b>161.44</b>. Hoa's best possible lineup, every right call made, comes to <b>160.58</b>.<br>He never had a chance. That's almost comforting."
+  },
+  {
+   "type": "chips",
+   "title": "One swap away, <em>since 2021</em>",
+   "chips": [
+    {"name": "Erick", "tag": "2021 · Rd 1"},
+    {"name": "Jason", "tag": "2021 · Final"},
+    {"name": "Matt", "tag": "2024 · Rd 1"},
+    {"name": "Adam", "tag": "2024 · Rd 1"},
+    {"name": "Jason", "tag": "2024 · Semi"},
+    {"name": "Chris", "tag": "2024 · Semi"},
+    {"name": "Matt", "tag": "2025 · Semi"},
+    {"name": "Tola", "tag": "2026 · Rd 1"}
+   ],
+   "facts": [
+    {"k": "Knocked out before Week 16", "v": "27"},
+    {"k": "One bench swap from winning", "v": "8"}
+   ],
+   "kicker": "Three of the eight lost to <b>David</b>, who won the title both years. A ring is partly other people's benches."
+  },
+  {
+   "type": "hook",
+   "eyebrow": "The part that stings",
+   "stat": "134",
+   "statSub": "the lowest score of the round",
+   "say": "It was the highest-scoring first round since 2021, and the first where <b>all four teams</b> cleared 134.<br>In the 10 opening games before this year, Tola's score would have won 4. Hoa's would have won 6."
+  }
+ ],
+ "tag": ["Tola", "Hoa"]
+}
