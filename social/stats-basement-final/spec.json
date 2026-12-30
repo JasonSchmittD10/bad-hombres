@@ -1,0 +1,101 @@
+{
+ "slug": "basement-final",
+ "label": "Hard Numbers",
+ "slides": [
+  {
+   "type": "hook",
+   "eyebrow": "Hard Numbers",
+   "stat": "12 v 12",
+   "statSize": 210,
+   "statSub": "for the 2026 title",
+   "say": "Dylan finished last in 2024.<br>Wes finished last in 2025.<br>This week they play <b>for the championship</b>."
+  },
+  {
+   "type": "cards",
+   "title": "How they <em>got here</em>",
+   "cards": [
+    {
+     "who": "Dylan",
+     "name": "Dylan",
+     "tag": "2021‑25 · 23‑47",
+     "tone": "bad",
+     "ln": "Finished 8th, 12th, 10th, 12th and 9th. <b>Fewest wins in the league</b> over those five years."
+    },
+    {
+     "who": "Wes",
+     "name": "Wes",
+     "tag": "2021‑25 · 31‑39",
+     "tone": "bad",
+     "ln": "Finished 10th, 10th, 4th, 10th and 12th. One trip to the playoffs, <b>two losses</b>."
+    }
+   ],
+   "kicker": "By average finish from 2021 to 2025, Wes was the second‑worst manager in the league. <b>Dylan was the worst.</b>"
+  },
+  {
+   "type": "chips",
+   "title": "Every final's <em>combined résumé</em>",
+   "chips": [
+    {
+     "name": "Chris + Erick",
+     "tag": "2022 · 14‑14"
+    },
+    {
+     "name": "Matt + Jason",
+     "tag": "2023 · 30‑26"
+    },
+    {
+     "name": "David + Hoa",
+     "tag": "2024 · 46‑38"
+    },
+    {
+     "name": "David + Tola",
+     "tag": "2025 · 59‑53"
+    },
+    {
+     "name": "Dylan + Wes",
+     "tag": "2026 · 54‑86"
+    }
+   ],
+   "kicker": "Combined regular‑season records since 2021, before the season they made the final. <b>This is the first losing one, and it's 32 games under.</b>"
+  },
+  {
+   "type": "cards",
+   "title": "The champions <em>play for third</em>",
+   "cards": [
+    {
+     "who": "Chris",
+     "name": "Chris",
+     "tag": "2022 champion",
+     "tone": "good",
+     "ln": "The 1 seed. Lost his semifinal to <b>Dylan</b>, a 6 seed who went 7‑7."
+    },
+    {
+     "who": "Drew",
+     "name": "Drew",
+     "tag": "2021 champion",
+     "tone": "good",
+     "ln": "The league's top scorer. Lost his semifinal to <b>Wes</b>, who was 9th in points."
+    }
+   ],
+   "kicker": "The two guys with rings are the undercard."
+  },
+  {
+   "type": "hook",
+   "eyebrow": "Dylan vs. Wes since 2021",
+   "stat": "4‑4",
+   "statSub": "in the regular season",
+   "say": "They met once this year, in Week 11.<br>Wes won by <b>1.04</b>.<br>Dylan has had six weeks to think about it."
+  },
+  {
+   "type": "hook",
+   "eyebrow": "Somebody has to win",
+   "stat": "0",
+   "statSub": "titles by a former last‑place team",
+   "say": "That's since 2021. Tola is the only other one to reach a final, and he lost it last year.<br>This time it can't miss. <b>Matt</b> just finished last at 3‑11, so he should keep December open."
+  }
+ ],
+ "tag": [
+  "Dylan",
+  "Wes"
+ ]
+}
