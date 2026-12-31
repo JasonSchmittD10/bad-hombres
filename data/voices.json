@@ -3,7 +3,7 @@
   "wes": {
     "bit": "Pastor Wes's Lock of the Week",
     "record": {
-      "w": 6,
+      "w": 7,
       "l": 7
     },
     "locks": [
@@ -83,8 +83,14 @@
       {
         "week": 16,
         "pick": "Wes over Drew",
-        "result": null,
+        "result": "W",
         "quote": "Everybody blew out their candle, and everybody's candle came back on."
+      },
+      {
+        "week": 17,
+        "pick": "Dylan over Wes",
+        "result": null,
+        "quote": "Eleven lines on that sheet, brothers, and every one of them was me."
       }
     ]
   },

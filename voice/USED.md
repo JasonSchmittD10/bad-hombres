@@ -401,3 +401,16 @@ bit it touched. Newest at the bottom. (VOICE_GUIDE.md, "The October 2026 reset",
   like them to just score"; Wes and Dylan have never played for the trophy "as far back as the record book goes" (also in
   the wk 16 preview; it rests unless they meet). Closer: "If Drew gets there, he owes a kicker dinner." No labels, no CAPS,
   no commissioner.
+- **wk 17 preview** — "Wes Pulled Out Just in Time" (Mike Hunt, ~500 words; the championship, New Year's Eve; no Week 16
+  recap ran, so the intro carries the semifinals; chat export ends Oct 23, no chat accent). Opening: last Thursday's printed
+  lineup against the one Wes actually started (Purdy and the Chiefs out, Prescott and the Jets in; leave them and he loses
+  by less than two). Devices: the commissioner's team name Pull-Out Game Weak, "Wes doesn't have that problem." / "Chris
+  does." (commissioner hit); Chris's bench (Perine or Douglas would each have won it; the bench what-if is spent) and Pat
+  Bryant cut the day he was added; "One of them finally gets a turn" (sincere beat); two Packers on Monday night; Wes "has
+  until Saturday night to do it again"; "I've ridden Dylan for two weeks… this is where I get off" (prediction to grade: Wes
+  over Dylan). No hinge line, caps or radio station. Wes's object: the deer feeder at the silent auction for the fellowship
+  hall roof (the bid sheet, reading glasses in the truck, Sister Connie, eleven bids against himself, forty to a hundred and
+  forty); "Book of Bids"; pick Dylan over Wes, against himself ("I lost to that fella ten times, and I still went home with
+  the feeder"). Hero: a popped champagne cork beside its wire cage on dark cloth (Openverse/rawpixel, CC0, "Champagne cork").
+  Instagram: hook on the eight split meetings, the ninth for the championship; "five days of being completely normal about
+  it"; Chris and Drew "know what they're missing".

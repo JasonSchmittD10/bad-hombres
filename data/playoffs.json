@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-28T21:45:15-05:00",
+ "updated": "2026-12-31T13:04:35-05:00",
  "seeds": {
   "Chris": 1,
   "Wes": 2,
@@ -56,7 +56,7 @@
   {
    "week": 16,
    "name": "Semifinals",
-   "status": "live",
+   "status": "final",
    "games": [
     {
      "label": "SF",
@@ -73,7 +73,8 @@
       "seed": 6,
       "s": 130.54,
       "p": 136.59
-     }
+     },
+     "winner": "Dylan"
     },
     {
      "label": "SF",
@@ -88,9 +89,10 @@
       "m": "Drew",
       "t": "I Stand with Jordon",
       "seed": 4,
-      "s": 113.4,
+      "s": 117.1,
       "p": 135.54
-     }
+     },
+     "winner": "Wes"
     },
     {
      "label": "5th",
@@ -98,24 +100,60 @@
       "m": "Hoa",
       "t": "Critical Chase Theory",
       "seed": 3,
-      "s": 122.68,
+      "s": 123.78,
       "p": 131.27
      },
      "b": {
       "m": "Tola",
       "t": "Alien Awareness",
       "seed": 5,
-      "s": 80.24,
+      "s": 88.24,
       "p": 115.1
-     }
+     },
+     "winner": "Hoa"
     }
    ]
   },
   {
    "week": 17,
    "name": "Championship",
-   "status": "waiting",
-   "games": []
+   "status": "preseason",
+   "games": [
+    {
+     "label": "Final",
+     "a": {
+      "m": "Wes",
+      "t": "MikeLee4 Prez",
+      "seed": 2,
+      "s": 0.0,
+      "p": 125.54
+     },
+     "b": {
+      "m": "Dylan",
+      "t": "Carlie’s Headset",
+      "seed": 6,
+      "s": 0.0,
+      "p": 140.27
+     }
+    },
+    {
+     "label": "3rd",
+     "a": {
+      "m": "Chris",
+      "t": "Maye the Force Be With You",
+      "seed": 1,
+      "s": 0.0,
+      "p": 116.12
+     },
+     "b": {
+      "m": "Drew",
+      "t": "I Stand with Jordon",
+      "seed": 4,
+      "s": 0.0,
+      "p": 130.98
+     }
+    }
+   ]
   }
  ],
  "champion": null
