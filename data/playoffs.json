@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-31T13:04:35-05:00",
+ "updated": "2027-01-01T01:32:13-05:00",
  "seeds": {
   "Chris": 1,
   "Wes": 2,
@@ -117,7 +117,7 @@
   {
    "week": 17,
    "name": "Championship",
-   "status": "preseason",
+   "status": "live",
    "games": [
     {
      "label": "Final",
@@ -125,15 +125,15 @@
       "m": "Wes",
       "t": "MikeLee4 Prez",
       "seed": 2,
-      "s": 0.0,
-      "p": 125.54
+      "s": 15.0,
+      "p": 124.73
      },
      "b": {
       "m": "Dylan",
       "t": "Carlie’s Headset",
       "seed": 6,
-      "s": 0.0,
-      "p": 140.27
+      "s": 26.8,
+      "p": 141.17
      }
     },
     {
@@ -143,14 +143,14 @@
       "t": "Maye the Force Be With You",
       "seed": 1,
       "s": 0.0,
-      "p": 116.12
+      "p": 137.06
      },
      "b": {
       "m": "Drew",
       "t": "I Stand with Jordon",
       "seed": 4,
       "s": 0.0,
-      "p": 130.98
+      "p": 120.68
      }
     }
    ]
